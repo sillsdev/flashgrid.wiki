@@ -1,5 +1,5 @@
-Welcome to the FlashGrid wiki.
+FlashGrid is an addon (a.k.a extension, plugin) for the popular flashcard program Anki. It adds the ability to drill by selecting from a grid (similar to the grids used in Rosetta Stone or Vocabulary Manager).
 
-Not yet created (still vaporware).
+Anki itself will diplay the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close and the main window will advance to the next card.
 
-This is an addon for Anki that lets you drill with your flashcards using a visual grid.
+To ignore the grid for a given card, press Esc (or the X button). To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
