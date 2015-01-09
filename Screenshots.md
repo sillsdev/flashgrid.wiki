@@ -4,7 +4,7 @@ FlashGrid is designed to work with any Anki deck, provided that it makes sense t
 
 * For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away, so it tries to only display the actual back.
 
-The Japanese deck shown below has five types of cards total (I've color-coded them for clarity). It has two record types ('note types): one with two card templates, and the other with three. So, Anki will auto-generate either two or three cards for each record.
+The Japanese deck shown below has five types of cards total (I've color-coded them for clarity). It has two record types ('note types): a Sentence has two card templates, and a Vocabulary item has three. So, Anki will auto-generate either two or three cards for each record.
 
 * (a1) Here, the Front shows English text and a picture; the Back shows Japanese text and plays audio.
 
@@ -12,12 +12,20 @@ The Japanese deck shown below has five types of cards total (I've color-coded th
 
 [[images/jpnEngToJpnBack.png]]
 
-* (a2) If FlashGrid is enabled, then between those two steps, this grid will pop up. It shows the Front unmodified (on the left). The Back is mixed randomly into a grid of Backs, its image size is reduced, and audio is suppressed until after you've selected the correct Back. 
+* (a2) If FlashGrid is enabled, then between those two steps, this grid will pop up. It shows the Front unmodified (on the left). The Back is mixed randomly into a grid of Backs, and audio is suppressed until after you've selected the correct Back. 
 
 [[images/jpnEngToJpnGrid.png]]
 
-* (b1) Here,
+* (b1) Here, the Front of a Sentence displays Japanese text; the Back shows the English and an image.
 
-* (b2) FlashGrid
-(I have also manually tweaked the font size down to 18 pt.)
+[[images/jpnEngToJpn2.png]]
 
+[[images/jpnEngToJpn2Back.png]]
+
+* (b2) Again, if a FlashGrid pops up in between, it will show the Front unmodified and the Back mixed randomly into a grid. 
+
+[[images/jpnEngToJpn2Grid.png]]
+
+Note: This image reflects the fact that I manually tweaked the card Backs' templates' font sizes down from 40 pt to 18 pt.
+
+FlashGrid automatically removed the Front from each card Back, but that template also included a `{{Reading}}` field on the back. This should be removed or moved up above the `<hr/>` horizontal line in order to not 'give it away'.
