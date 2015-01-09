@@ -4,9 +4,13 @@ TIP: If you've not used Anki before, please get comfortable with it first so you
 
 Recommended decks:
 * https://ankiweb.net/shared/info/4271439873 (Japanese Core 2000 Step 01 Listening Sentence Vocab + Images)
+* https://ankiweb.net/shared/decks/images is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating.
 
-Anki itself will diplay the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close and the main window will advance to the next card.
+For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close and the main window will advance to the next card.
 
 To ignore the grid for a given card, press Esc (or the X button). To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
 TIP: make sure your card's back doesn't include give-away info from the front. Since quite a few decks do include the front in the back, FlashGrid attempts to not display any data found on the card back up to and including the first <HR> tag (horizontal rule). If no <HR> is found, the whole card will be displayed.
+
+Known issues:
+  https://github.com/sillsdev/flashgrid/issues
