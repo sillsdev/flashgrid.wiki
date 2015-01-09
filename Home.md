@@ -4,6 +4,9 @@ TIP: If you've not used Anki before, please get comfortable with it first so you
 
 Recommended decks:
 * https://ankiweb.net/shared/info/4271439873 (Japanese Core 2000 Step 01 Listening Sentence Vocab + Images)
+
+  TIP: this deck's font size is set very large (40 pt); try tweaking its card backs to use 18 pt instead.
+
 * https://ankiweb.net/shared/decks/images is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating.
 
 For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close and the main window will advance to the next card.
