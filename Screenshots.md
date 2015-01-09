@@ -22,10 +22,12 @@ The Japanese deck shown below has five types of cards total (I've color-coded th
 
 [[images/jpnJpnToEng2Back.png]]
 
-* (b2) Again, if a FlashGrid pops up in between, it will show the Front unmodified and the Back mixed randomly into a grid. 
+Note that if you scrolled up here, you'd see the front and a horizontal line.
+
+* (b2) Again, if FlashGrid is turned on, a grid will pop up in between and will show the Front unmodified and the Back mixed randomly into a grid. Images are automatically restricted in size for the sake of the grid.
 
 [[images/jpnJpnToEng2Grid.png]]
 
 Note: This image reflects the fact that I manually tweaked the card Backs' templates' font sizes down from 40 pt to 18 pt.
 
-FlashGrid automatically removed the Front from each card Back, but that template also included a `{{Reading}}` field on the back. This should be removed or moved up above the `<hr/>` horizontal line in order to not 'give it away'.
+FlashGrid automatically removed the Front from each card Back, but that template also included a `{{Reading}}` field on the back. This should be removed or moved up above the `<hr/>` horizontal line in order to not 'give anything away'.
