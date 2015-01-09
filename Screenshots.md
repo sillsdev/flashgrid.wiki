@@ -8,9 +8,9 @@ The Japanese deck shown below has five types of cards total (I've color-coded th
 
 * (a1) Here, Front shows English text and a picture; Back show Japanese text and plays audio.
 
-[[images/jpnEngToJpn]]
+[[images/jpnEngToJpn.png]]
 
-[[images/jpnEngToJpnBack]]
+[[images/jpnEngToJpnBack.png]]
 
 * (a2) FlashGrid shows Front unmodified (on the left); Back is mixed randomly into a grid of Backs, its image size is reduced, and audio is suppressed until after you've selected the correct Back. 
 
