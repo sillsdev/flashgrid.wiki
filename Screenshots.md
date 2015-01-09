@@ -18,13 +18,13 @@ The Japanese deck shown below has five types of cards total (I've color-coded th
 
 * (b1) Here, the Front of a Sentence displays Japanese text; the Back shows the English and an image.
 
-[[images/jpnEngToJpn2.png]]
+[[images/jpnJpnToEng2.png]]
 
-[[images/jpnEngToJpn2Back.png]]
+[[images/jpnJpnToEng2Back.png]]
 
 * (b2) Again, if a FlashGrid pops up in between, it will show the Front unmodified and the Back mixed randomly into a grid. 
 
-[[images/jpnEngToJpn2Grid.png]]
+[[images/jpnJpnToEng2Grid.png]]
 
 Note: This image reflects the fact that I manually tweaked the card Backs' templates' font sizes down from 40 pt to 18 pt.
 
