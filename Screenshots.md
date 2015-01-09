@@ -4,12 +4,20 @@ FlashGrid is designed to work with any Anki deck, provided that it makes sense t
 
 * For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away, so it tries to only display the actual back.
 
-The Japanese deck shown below has several types of cards (I've color-coded them for clarity).
+The Japanese deck shown below has five types of cards total (I've color-coded them for clarity). It has two record types ('note types): one with two card templates, and the other with three. So, Anki will auto-generate either two or three cards for each record.
 
-* Front shows English text and a picture; Back show Japanese text and plays audio.
-[[images/indo1.png]]
+* (a1) Here, Front shows English text and a picture; Back show Japanese text and plays audio.
 
+[[images/jpnEngToJpn]]
 
-* FlashGrid shows Front unmodified (on the left); Back is mixed randomly into a grid of Backs, its image size is reduced, and audio is suppressed until after you've selected the correct Back. (I have also manually tweaked the font size down to 18 pt.)
+[[images/jpnEngToJpnBack]]
 
+* (a2) FlashGrid shows Front unmodified (on the left); Back is mixed randomly into a grid of Backs, its image size is reduced, and audio is suppressed until after you've selected the correct Back. 
+
+[[images/jpnEngToJpn.png]]
+
+* (b1) Here,
+
+* (b2) FlashGrid
+(I have also manually tweaked the font size down to 18 pt.)
 
