@@ -5,7 +5,7 @@ TIP: If you've not used Anki before, please get comfortable with it first so you
 Recommended decks:
 * https://ankiweb.net/shared/info/4271439873 (Japanese Core 2000 Step 01 Listening Sentence Vocab + Images)
 
-  TIP: this deck's font size is set very large (40 pt); try tweaking its card backs to use 18 pt instead. (See the screenshots page.)
+  TIP: this deck's font size is set very large (40 pt); try tweaking its card backs to use 18 pt instead: Tools, Manage Note Types, Cards, Back (bottom-left area).
 
 * https://ankiweb.net/shared/decks/images is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating.
 
