@@ -31,3 +31,11 @@ Note that if you scrolled up here, you'd see the front and a horizontal line.
 Note: This image reflects the fact that I manually tweaked the card Backs' templates' font sizes down from 40 pt to 18 pt.
 
 FlashGrid automatically removed the Front from each card Back, but that template also included a `{{Reading}}` field on the back. This should be removed or moved up above the `<hr/>` horizontal line in order to not 'give anything away'.
+
+* (c) If you toggle the grid size up to 3x3, do make sure your flashcards are clean/small enough to fit comfortably. This template would need to be reduced, probably by removing fields or line breaks, or reducing font sizes.
+
+[[images/jpnJpnAudToEngGrid3x3.png]]
+
+
+
+
