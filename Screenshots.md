@@ -7,6 +7,8 @@ FlashGrid is designed to work with any Anki deck, provided that it makes sense t
 The Japanese deck shown below has several types of cards (I've color-coded them for clarity).
 
 * Front shows English text and a picture; Back show Japanese text and plays audio.
+[[images/indo1.png]]
+
 
 * FlashGrid shows Front unmodified (on the left); Back is mixed randomly into a grid of Backs, its image size is reduced, and audio is suppressed until after you've selected the correct Back. (I have also manually tweaked the font size down to 18 pt.)
 
