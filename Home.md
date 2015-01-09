@@ -10,7 +10,7 @@ For a given flashcard, Anki itself will display the front of the flashcard and p
 
 To ignore the grid for a given card, press Esc (or the X button). To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
-TIP: make sure your card's back doesn't include give-away info from the front. Since quite a few decks do include the front in the back, FlashGrid attempts to not display any data found on the card back up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card will be displayed.
+TIP: make sure your card's back doesn't include give-away info from the front. Since quite a few decks do include the front in the back, FlashGrid attempts to not display any data found on the card back up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
 
 Known issues:
 
