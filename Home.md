@@ -1,3 +1,5 @@
+Issue Tracker: https://github.com/sillsdev/flashgrid/issues
+
 FlashGrid is an addon (a.k.a extension, plugin) for the popular flashcard program Anki. It adds the ability to drill by selecting from a grid (similar to the grids used in Rosetta Stone or Vocabulary Manager).
 
 TIP: If you've not used Anki before, please get comfortable with it first so you'll understand what Anki does and what the addon does (especially if you encounter any issues). It's best to start by downloading a high-quality shared deck that includes both images and audio, or you can create your own.
@@ -25,6 +27,5 @@ Download:
 * FlashGrid: 1696860493 (https://ankiweb.net/shared/info/1696860493)
 
 
-Known issues:
-
+For known issues, see:
   https://github.com/sillsdev/flashgrid/issues
