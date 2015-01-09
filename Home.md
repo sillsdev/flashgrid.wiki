@@ -9,11 +9,21 @@ Recommended decks:
 
 * https://ankiweb.net/shared/decks/images is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating.
 
-For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close and the main window will advance to the next card.
+For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close, and the main window will advance to the next card.
 
 To ignore the grid for a given card, press Esc (or the X button). To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
+[[images/menuItems.png]]
+
 TIP: make sure your card's back doesn't include give-away info from the front. Since quite a few decks do include the front in the back, FlashGrid attempts to not display any data found on the card back up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
+
+Download:
+
+* Anki: http://ankisrs.net/#download
+(Choose a desktop version for Windows, Mac, or Linux. So far, FlashGrid has only been tested on Windows.)
+
+* FlashGrid: 1696860493 (https://ankiweb.net/shared/info/1696860493)
+
 
 Known issues:
 
