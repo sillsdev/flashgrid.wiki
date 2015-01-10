@@ -4,7 +4,7 @@ There is a lot of good documentation available, such as the [[Anki Manual|http:/
 
 For more direct control over drilling, see the SRS section below, and also <http://ankisrs.net/docs/manual.html#filtered-decks-&-cramming>
 
-**To edit records:** From the main Anki screen ("Decks"), click Browse, then select a filter. Usually you'll want to select your deck's name or a specific Note Type's name.
+**To edit records:** From the main Anki screen ("Decks"), click Browse, then select a filter. Usually you'll want to select your deck's name or a specific Note Type's name. Find the record you want to edit and click its row, then edit its data fields. To insert an existing media file into a field, either click the paper clip button, or enter the file name in this format: `[sound:SomeSoundBite.mp3]` . You can also use the record button to add audio. (Note: to manually enter images filenames, you can specify `<img src="SomeImage.jpg">` ; however, you actually have to specify something like `(img src="SomeImage.jpg")` and then use find/replace to replace ) and then ( with angle brackets. The paper clip button is much easier unless you're bulk processing lots of images.)
 
 **To create records:** Open the Browse view, choose your deck, then click Add.
 
