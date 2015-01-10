@@ -1,8 +1,24 @@
-There is a lot of good documentation available, such as the [[Anki Manual|http://ankisrs.net/docs/manual.html]]) and [[Youtube channel|https://www.youtube.com/channel/UCFt1oYUNiwkMaJTSZiFEodQ]]. But here is a quick overview of some relevant concepts and features.
+There is a lot of good documentation available, such as the [[Anki Manual|http://ankisrs.net/docs/manual.html]]) and [[Youtube channel|https://www.youtube.com/channel/UCFt1oYUNiwkMaJTSZiFEodQ]]. But here is a quick overview of some relevant features and concepts.
+
+**To drill:** From the main Anki screen ("Decks"), click directly on the name of the deck, then click Study Now.
+
+**To edit records:** From the main Anki screen ("Decks"), click Browse, then select a filter. Usually you'll want to select your deck's name or a specific Note Type's name.
+
+**To create records:** Open the Browse view, choose your deck, then click Add.
+
+OR, from the main screen, click Add, then choose the target deck from the dropdown list.
+
+**To create a new deck:** From the main Anki screen ("Decks"), click the "Create Deck" button at the bottom.
+
+**To add a new Note Type or a new field:** Tools, Manage Note Types.
+
+OR, while browsing, click the the "Fields..." button.
+
+**To create or tweak a flashcard template:** The "Cards..." button is right next to the "Fields..." button (see above). <See: http://ankisrs.net/docs/manual.html#cards-and-templates>
 
 ## Records are called Notes
 
-A record is a collection of data fields; Anki calls these notes. For example if you've created a Note Type called Vocab and added several fields to it, then every note you create of that type will have those fields. One of those notes might look like this:
+A computer database record is a collection of data fields; Anki calls these records 'notes'. For example, if you've created a Note Type called MyVocab and added several fields to it, then every note you create of that type will have those fields on it. One of those notes might look like this:
 
     Note of type MyVocab:`
       MyWord: comer`
@@ -10,7 +26,9 @@ A record is a collection of data fields; Anki calls these notes. For example if 
       MyExample: No como pescados vivos.`
       MyTranslation: I don't eat live fish.`
 
-In Anki, the actual flashcards are just little automatically generated records that point back to their underlying Note. This means that you can have several cards all based on one Note, and Anki manages them for you--you don't have to paste and edit your data in multiple places. For example, you could tell Anki to automatically create four different cards for each MyVocab note. Here's one simple card template:
+## Multi-sided cards are called Notes-with-multiple-cards
+
+In Anki, the actual flashcards are just little automatically-generated records that point back to their underlying Note. (These little records keep track of how soon that card is due, etc.) This means that you can have several cards all based on one Note, and Anki manages them for you--you don't have to paste and edit your data in multiple places. For example, you could tell Anki to automatically create four different cards for each MyVocab note. Here's the first one:
 
     Card1:
       Front: {{MyMeaning}}
@@ -18,10 +36,15 @@ In Anki, the actual flashcards are just little automatically generated records t
 
 Which would give us cards like this one, which gives you an English meaning and asks you to remember the Spanish word:
 
-    Front: to eat
-    Back: comer
+Front:
 
-Let's make the next card template a bit more helpful:
+    to eat
+
+Back:
+
+     comer
+
+Let's make the second card template a bit more helpful:
 
     Card2:
       Front: {{MyWord}}
@@ -29,19 +52,30 @@ Let's make the next card template a bit more helpful:
 
 Which would give us cards like this one:
 
-    Front: comer
-    Back: to eat; No como pescados vivos.; I don't eat live fish.
+Front:
 
-We could make two similar cards for MyExample/MyTranslation.
+    comer
 
-Anki displays notes and cards together in a single view, so it *looks* like there are multiple copies of the data, but really there's just one note and four cards:
+Back:
 
-[[screenshotzz]]
+            to eat
+    No como pescados vivos
+    I don't eat live fish.
 
-Anki also lets you include images and audio in your notes and make use of them in your cards.
+We could make similar card templates (Card3, Card4) for MyExample and MyTranslation.
 
-## Multi-sided cards are called notes with multiple cards
+Anki displays notes and cards together in a single view, so it *looks* like there are multiple copies of the Note record, but really there's just one Note and four cards:
 
-## SRS
+[[images/notesAndRecordsMarked.png]]
+
+Anki also lets you include images and audio in your Notes and make use of them in your cards.
+
+## Creating a deck
+
+## Spaced Repetition System (SRS)
+
+Anki uses a special process call SRS to present your cards to you in a prioritized way. Cards that you can answer easily will be shown less often than cards you have difficulty with.
+
+This is why Anki asks you whether you got the answer right, and how hard it was.
 
 
