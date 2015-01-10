@@ -4,6 +4,8 @@ FlashGrid is an addon (a.k.a extension, plugin) for the popular flashcard progra
 
 [[images/jpnEngToJpnGrid.png]]
 
+Please check out the [[Screenshots]] first to see what FlashGrid provides and how it should look.
+
 TIP: If you've not used Anki before, please [[get comfortable with it first|Anki Overview]] so you'll understand what Anki does and what the addon does--especially if you encounter any issues.
 
 Download:
