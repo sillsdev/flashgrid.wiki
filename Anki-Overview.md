@@ -10,7 +10,7 @@ For more direct control over drilling, see the SRS section below, and also <http
 
 OR, from the main screen, click Add, then choose the target deck from the dropdown list.
 
-**To create a new deck:** From the main Anki screen ("Decks"), click the "Create Deck" button at the bottom.
+**To create a new deck:** From the main Anki screen ("Decks"), click the "Create Deck" button at the bottom, then give it a name. You can add new cards of any Note Type to any deck.
 
 **To add a new Note Type or a new field:** Tools, Manage Note Types.
 
@@ -68,11 +68,10 @@ We could make similar card templates (Card3, Card4) for MyExample and MyTranslat
 
 Anki displays notes and cards together in a single view, so it *looks* like there are multiple copies of the Note record, but really there's just one Note and four cards:
 
+Screenshot:
 [[images/notesAndRecordsMarked.png]]
 
 Anki also lets you include images and audio in your Notes and make use of them in your cards.
-
-## Creating a deck
 
 ## Spaced Repetition System (SRS)
 
