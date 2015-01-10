@@ -45,7 +45,7 @@ If you intend to keep editing the source data, and the data is in an XML file (s
 
 ## Drill a bit with plain Anki and no FlashGrid
 
-Launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
+Now that you have some data, it's time to see how Anki works out of the box. Launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
 
 ## Install FlashGrid
 
