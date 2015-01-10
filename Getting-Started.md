@@ -27,7 +27,7 @@ This has the lowest learning curve because the images, audio, and card designs h
 
 ### (b) Getting started with an empty deck
 
-This is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|]] for a full reference on how to do the following:
+This is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|http://ankisrs.net/docs/manual.html]] for a full reference on how to do the following:
 
 1. Create and name a new deck
 
