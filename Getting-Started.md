@@ -35,4 +35,11 @@ Recommended decks:
 ## Drill with FlashGrid
 
 
+For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close, and the main window will advance as if you had clicked Anki's Show Answer button.
+
+To ignore the grid for a given card, press Esc (or the X button). You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
+
+[[images/menuItems.png]]
+
+
 
