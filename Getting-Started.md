@@ -33,7 +33,7 @@ This is the best way to really learn how Anki works. See the [[Anki Overview]] p
 
 1. Select or create an appropriate Note Type
 
-1. Create a new record of that Note Type
+1. Create a new record of that Note Type. Do this at least four times so you can fill a 2x2 grid.
 
 1. Enter data into that record, and associated media filenames. Make sure that matching media files are in your <%userprofile%\Documents\Anki\User 1\collection.media> folder.
 
