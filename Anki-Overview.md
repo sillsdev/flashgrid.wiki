@@ -1,6 +1,8 @@
 There is a lot of good documentation available, such as the [[Anki Manual|http://ankisrs.net/docs/manual.html]]) and [[Youtube channel|https://www.youtube.com/channel/UCFt1oYUNiwkMaJTSZiFEodQ]]. But here is a quick overview of some relevant features and concepts.
 
-**To drill:** From the main Anki screen ("Decks"), click directly on the name of the deck, then click Study Now.
+**To drill (review cards):** From the main Anki screen ("Decks"), click directly on the name of the deck, then click Study Now.
+
+For more direct control over drilling, see the SRS section below, and also <http://ankisrs.net/docs/manual.html#filtered-decks-&-cramming>
 
 **To edit records:** From the main Anki screen ("Decks"), click Browse, then select a filter. Usually you'll want to select your deck's name or a specific Note Type's name.
 
@@ -78,4 +80,7 @@ Anki uses a special process call SRS to present your cards to you in a prioritiz
 
 This is why Anki asks you whether you got the answer right, and how hard it was.
 
+If you want to control exactly which cards you're going to review right now, and the "Custom Study" button's aren't what you want, try going to Browse view and tagging the cards you want, then use "Custom Study" on that tag. Or, you can use Tool, Create Filtered Deck... Then, after you've reviewed a card in that deck, it will drop out (it still knows its own home deck.)
+
+<http://ankisrs.net/docs/manual.html#filtered-decks-&-cramming>
 
