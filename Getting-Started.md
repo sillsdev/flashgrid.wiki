@@ -28,18 +28,23 @@ Recommended decks:
 
 ## Drill a bit with plain Anki
 
+Simply launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
 
 ## Install FlashGrid
 
+As with any Anki addon, all you need to do is tell Anki the addon's ID number, and then restart Anki once it has finished downloading and installing it.
+
+The ID number for FlashGrid: 1696860493 
+
+https://ankiweb.net/shared/info/1696860493
 
 ## Drill with FlashGrid
 
+With FlashGrid installed, start studying in the usual way: launch Anki, click on the name of the deck, then click "Study Now". FlashGrid can be toggled off and on while Anki is running, but it will always be turned on after restarting Anki.
 
-For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. The FlashGrid addon then pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a grid (2x2 or 3x3) of card **backs**. Click on the one that corresponds to the card front and the window will close, and the main window will advance as if you had clicked Anki's Show Answer button.
+For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. At that point, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. Click on the one that corresponds to the card front in question and the window will close, and the main window will advance as if you had clicked Anki's Show Answer button.
 
-To ignore the grid for a given card, press Esc (or the X button). You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
+To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
 [[images/menuItems.png]]
-
-
 
