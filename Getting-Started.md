@@ -11,24 +11,41 @@ Check and see whether there is already a shared deck for the language you want t
 
 TIP: Whichever method you use, make sure your card's back doesn't include info from the front, since that would give away the answer. Since quite a few decks do include the front as the first part of the back, FlashGrid attempts to not display any data found on the card back, up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
 
-### (a) Getting Started with a Shared Deck
+### (a) Getting started with a shared deck
 
+This has the lowest learning curve because the images, audio, and card designs have already been done. However, there is wide variation in the quality and complexity of decks that people have shared. 
 
-Recommended decks:
-
-* <https://ankiweb.net/shared/decks/images> is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating.  
+<https://ankiweb.net/shared/decks/images> is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating. Here are a few that work well:
 
 * [[Japanese Core 2000 Step 01 Listening Sentence Vocab + Images|https://ankiweb.net/shared/info/4271439873]]
 
   TIP: this deck's font size is set very large (40 pt); try tweaking its card backs to use 18 pt instead: Tools, Manage Note Types, Cards, Back (bottom-left area).
 
-### (b) Getting Started with an Empty Deck
+* foo
 
-### (c) Getting Started with a Lexicon file (LIFT)
+* bar
 
-## Drill a bit with plain Anki
+### (b) Getting started with an empty deck
 
-Simply launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
+This is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|]] for a full reference on how to do the following:
+
+1. Create and name a new deck
+
+1. Select or create an appropriate Note Type
+
+1. Create a new record of that Note Type
+
+1. Enter data into that record, and associated media filenames. Make sure that matching media files are in your <%userprofile%\Documents\Anki\User 1\collection.media> folder.
+
+### (c) Getting started by pulling external data into Anki
+
+If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] .
+
+If you intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
+
+## Drill a bit with plain Anki and no FlashGrid
+
+Launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
 
 ## Install FlashGrid
 
@@ -38,7 +55,7 @@ The ID number for FlashGrid: 1696860493
 
 https://ankiweb.net/shared/info/1696860493
 
-## Drill with FlashGrid
+## Drill in Anki with FlashGrid on
 
 With FlashGrid installed, start studying in the usual way: launch Anki, click on the name of the deck, then click "Study Now". FlashGrid can be toggled off and on while Anki is running, but it will always be turned on after restarting Anki.
 
