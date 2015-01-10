@@ -17,4 +17,6 @@ Download:
 
 * FlashGrab addon, for FLEx/WeSay users: 915685712 (<https://ankiweb.net/shared/info/915685712>)
 
+Open source is freely available under the same license as Anki. Created by Jonathan Coombs (SIL International 2014).
+
 For known issues, see the [[Issue Tracker|https://github.com/sillsdev/flashgrid/issues]]
