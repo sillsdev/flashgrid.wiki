@@ -66,7 +66,7 @@ Back:
 
 We could make similar card templates (Card3, Card4) for MyExample and MyTranslation.
 
-Anki displays notes and cards together in a single view, so it *looks* like there are multiple copies of the Note record, but really there's just one Note and four cards:
+Anki displays notes and cards together in a single view, so it *looks* like there are multiple copies of the Note record, but really there's just one Note and four cards. When you edit any of the cards (using the pane below), you are really editing the Note, so the data in all four is instantly up-to-date.
 
 Screenshot:
 [[images/notesAndRecordsMarked.png]]
