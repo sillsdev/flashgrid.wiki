@@ -2,7 +2,7 @@ FlashGrid is designed to work with any Anki deck, provided that it makes sense t
 
 * It tries to shrink cards down to fit better into a grid, mainly by reducing image size. If you can reduce the font sizes used in your cards, that can help too.
 
-* For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away, so it tries to only display the actual back.
+* For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away and use too much space, so it tries to only display the actual card back.
 
 The Japanese deck shown below has five types of cards total (I've color-coded them for clarity). It has two record types ('note types): a Sentence has two card templates, and a Vocabulary item has three. So, Anki will auto-generate either two or three cards for each record.
 
