@@ -17,7 +17,7 @@ Download:
 
 * Shared decks: <https://ankiweb.net/shared/decks/images>
 
-* FlashGrab addon, for FLEx/WeSay users: 915685712 (<https://ankiweb.net/shared/info/915685712>)
+* FlashGrab addon, for one-way sync from XML; e.g. FLEx/WeSay users can use FlashGrab to pull data from their lexicon: 915685712 (<https://ankiweb.net/shared/info/915685712>)
 
 Open source is freely available under the same license as Anki. Created by Jonathan Coombs (SIL International 2015).
 
