@@ -1,6 +1,6 @@
-Click Add in the main window, and the Add Notes window will appear.
+In Anki, you create a Note record containing data and then Anki automatically generates one or more flashcards connected to that data. You can customize which fields each Note type has; in this example we'll use a dictionary-oriented note type, LIFT_Word, which is [included in FlashGrab](https://github.com/sillsdev/flashgrab/blob/master/syncxml/samples/lift-dictionary.apkg). To 'install' it, just download and double-click the APKG file, or select it via File, Import.
 
-You can create either a word card, or a sentence card.
+Click Add in the main Anki window, and the Add Notes dialog will appear. You can create either a LIFT_Word card or a LIFT_Sentence card. (Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence.)
 
 1) To create a word card, click the box next to "Type" [Screenshot with note type selection box circled] and select "LiftWords" [Is this the right new name, Jon]. Then fill in the following boxes:
 
