@@ -1,12 +1,14 @@
-In Anki, you create a Note record containing data and then Anki automatically generates one or more flashcards connected to that data. You can customize which fields each Note type has; in this example we'll use a dictionary-oriented note type, LIFT_Word, which is [included in FlashGrab](https://github.com/sillsdev/flashgrab/blob/master/syncxml/samples/lift-dictionary.apkg). To 'install' it, just download and double-click the APKG file, or select it via File, Import.
+In Anki, you create a Note record containing data and then Anki uses flashcard templates to automatically generate one or more flashcards that display that data. You can customize which fields each Note Type has; in this example we'll use two dictionary-oriented Note Types, LIFT_Word and LIFT_Sentence, which are [included in FlashGrab](https://github.com/sillsdev/flashgrab/blob/master/syncxml/samples/lift-dictionary.apkg). To 'install' it, just download and double-click the APKG file, or select it via File, Import.
 
-Click Add in the main Anki window, and the Add Notes dialog will appear. You can create either a LIFT_Word card or a LIFT_Sentence card. (Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence. Below, we'll just use the names "Word" and "Sentence".)
+Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence. Below, we'll just use the names "Word" and "Sentence".
+
+Click Add in the main Anki window, and the Add Notes dialog will appear. For language learning, you'd typically create either a Word card or a Sentence card. 
 
 ## Word cards
 
 To create a set of Word flashcards, click the box next to "Type" [Screenshot with note type selection box circled] and select "Word". Then fill in the following boxes:
 
-Click inside the box next to where it says "Lex Audio". You can either a) record it right then or b) select a file to use. 
+Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
 To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
 
@@ -23,7 +25,7 @@ Click inside the box next to where it says "Picture". Then click on the paper cl
 
 To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentences". Then fill in the following boxes:
 
-Click inside the box next to where it says "Example Audio" or "Sentence Audio". You can either a) record it right then or b) select a file to use. 
+Click inside the box next to where it says "Example Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
 To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
 
