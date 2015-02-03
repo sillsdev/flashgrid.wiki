@@ -4,7 +4,7 @@ Anki assumes that you will be creating all of your flashcards from scratch. If y
 * The data records (Notes) associated with the cards in that deck.
 * The corresponding Note Types (which determine which fields are available and which flashcards will be auto-generated).
 
-== Using existing Note Types
+## Using existing Note Types
 
 If you don't need to copy any of their data, then the only thing you need is the Note Type:
 
@@ -28,15 +28,18 @@ If there was useful data (such as pictures/videos, or meanings in a language suc
 
 Optionally, you may want to first disable all the copied cards, and only enable them once you've entered useful data into them.
 
-== Disabling all flashcards
+## Disabling multiple flashcards
 
 1. Go to the Browse view and select your new deck on the left side
+1. If you only want to disable some of your cards, enter a search query that finds them (or choose one of the provided canned searches on the left side).
 1. Click any flashcard row and choose Edit, Select All (Ctrl+A). 
 1. Click the Suspend button to disable all the selected cards. 
 
-== Enabling multiple flashcards
+## Enabling multiple flashcards
 
 1. To efficiently enable a set of newly-created or newly-completed cards, it's very helpful if they have the same tag. Here, we'll assume they've all been tagged with a "d13" tag (for "day 13").
 1. Go to Browse, then type a query into the search bar. Example: `tag:"d13"`
 1. Press Enter, then click any row. Choose Edit, Select All (Ctrl+A).
 1. Click the Suspend button to toggle their status (i.e. to enable/disable them).
+
+Notice that data and tags are stored in the Note record, which has one or more Flashcards generated for it. The flashcards each have their own scheduling information and can be suspended independently of each other. (They can even be placed in separate decks, but this is not recommended.)
