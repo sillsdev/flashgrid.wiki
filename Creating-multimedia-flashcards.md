@@ -1,37 +1,41 @@
 In Anki, you create a Note record containing data and then Anki automatically generates one or more flashcards connected to that data. You can customize which fields each Note type has; in this example we'll use a dictionary-oriented note type, LIFT_Word, which is [included in FlashGrab](https://github.com/sillsdev/flashgrab/blob/master/syncxml/samples/lift-dictionary.apkg). To 'install' it, just download and double-click the APKG file, or select it via File, Import.
 
-Click Add in the main Anki window, and the Add Notes dialog will appear. You can create either a LIFT_Word card or a LIFT_Sentence card. (Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence.)
+Click Add in the main Anki window, and the Add Notes dialog will appear. You can create either a LIFT_Word card or a LIFT_Sentence card. (Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence. Below, we'll just use the names "Word" and "Sentence".)
 
-1) To create a word card, click the box next to "Type" [Screenshot with note type selection box circled] and select "LiftWords" [Is this the right new name, Jon]. Then fill in the following boxes:
+## Word cards
 
-Type in the word in the box next to where it says "Word".
+To create a set of Word flashcards, click the box next to "Type" [Screenshot with note type selection box circled] and select "Word". Then fill in the following boxes:
 
-Type in the gloss in the box next to where it says "Gloss".
+Click inside the box next to where it says "Lex Audio". You can either a) record it right then or b) select a file to use. 
+
+To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
+
+To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
+
+If you have a written form, you can type it in the box next to where it says "Lexeme Form" or "Word".
+
+Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
 Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the picture you want to insert, select it, and then click "Open". 
 
-Click inside the box next to where it says "Audio". You can either a) record it right then or b) select a file to use. 
+
+## Sentence Cards
+
+To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentences". Then fill in the following boxes:
+
+Click inside the box next to where it says "Example Audio" or "Sentence Audio". You can either a) record it right then or b) select a file to use. 
 
 To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
 
 To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
 
+If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
 
-2) To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "LiftSentences" [Is this the right new name, Jon?]. Then fill in the following boxes:
-
-Type in the sentence in the box next to where it says "Sentence".
-
-Type in the gloss in the box next to where it says "Translation".
-
-Click inside the box next to where it says "Audio". You can either a) record it right then or b) select a file to use. 
-
-To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
-
-To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
+Type the translation in the box next to where it says "Example Translations" or "Translation".
 
 
-Note from manual about making unique cards:
+## Note from the Anki manual about making unique cards
 
-"Anki checks the first field for uniqueness, so it will warn you if you enter two cards with a Front field of “apple” (for example). The uniqueness check is limited to the current note type, so if you’re studying multiple languages, two cards with the same Front would not be listed as duplicates as long as you had a different note type for each language.
+Anki checks the first field for uniqueness, so it will warn you if you enter two cards with a Front field of “apple” (for example). The uniqueness check is limited to the current note type, so if you’re studying multiple languages, two cards with the same Front would not be listed as duplicates as long as you had a different note type for each language.
 
-Anki doesn’t check for duplicates in other fields automatically for efficiency reasons, but the browser has a “Find Duplicates” function which you can run periodically."
+Anki doesn’t check for duplicates in other fields automatically for efficiency reasons, but the browser has a “Find Duplicates” function which you can run periodically.
