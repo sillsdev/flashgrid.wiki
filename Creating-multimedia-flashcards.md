@@ -36,6 +36,8 @@ Type the translation in the box next to where it says "Example Translations" or 
 
 ## Note from the Anki manual about making unique cards
 
-Anki checks the first field for uniqueness, so it will warn you if you enter two cards with a Front field of “apple” (for example). The uniqueness check is limited to the current note type, so if you’re studying multiple languages, two cards with the same Front would not be listed as duplicates as long as you had a different note type for each language.
+Be sure to fill in whichever field is listed as the first one. You may need to reorder the fields: go to Browse, select a note of the right type, click the "Fields..." button, and Reposition.
 
-Anki doesn’t check for duplicates in other fields automatically for efficiency reasons, but the browser has a “Find Duplicates” function which you can run periodically.
+_Anki checks the first field for uniqueness, so it will warn you if you enter two cards with a Front field of “apple” (for example). The uniqueness check is limited to the current note type, so if you’re studying multiple languages, two cards with the same Front would not be listed as duplicates as long as you had a different note type for each language._
+
+_Anki doesn’t check for duplicates in other fields automatically for efficiency reasons, but the browser has a “Find Duplicates” function which you can run periodically._
