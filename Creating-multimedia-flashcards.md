@@ -8,35 +8,35 @@ Click Add in the main Anki window, and the Add Notes dialog will appear. For lan
 
 To create a set of Word flashcards, click the box next to "Type" [Screenshot with note type selection box circled] and select "Word". Then fill in the following boxes (fields):
 
-1. Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
+* Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
 To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
 
 To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
 
-1. If you have a written form, you can type it in the box next to where it says "Lexeme Form" or "Word".
+* If you have a written form, you can type it in the box next to where it says "Lexeme Form" or "Word".
 
-2. Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
+* Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
-1. Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the picture you want to insert, select it, and then click "Open". 
+* Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the picture you want to insert, select it, and then click "Open". 
 
-1. Enter any relevant tags in the Tags box, separated by spaces. For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`
+* Enter any relevant tags in the Tags box, separated by spaces. For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`
 
 ## Sentence Cards
 
 To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentences". Then fill in the following boxes (fields):
 
-1. Click inside the box next to where it says "Example Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
+* Click inside the box next to where it says "Example Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
 To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
 
 To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
 
-1. If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
+* If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
 
-1. Type the translation in the box next to where it says "Example Translations" or "Translation".
+* Type the translation in the box next to where it says "Example Translations" or "Translation".
 
-1. Enter any relevant tags in the Tags box, separated by spaces. (See above.)
+* Enter any relevant tags in the Tags box, separated by spaces. (See above.)
 
 ## Note from the Anki manual about making unique cards
 
