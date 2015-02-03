@@ -7,6 +7,7 @@ Anki assumes that you will be creating all of your flashcards from scratch. If y
 == Using existing Note Types
 
 If you don't need to copy any of their data, then the only thing you need is the Note Type:
+
 1. The instructor uses File, Export to create an APKG file (selecting only the deck in question).
 1. Import it by double-clicking the APKG (or via File, Import).
 1. Use Tools, Manage Note Types to clone the Note Type(s) you'll be using and give them helpful names, such as ArabicWord and ArabicSentence. (This cloning step is optional but recommended, except when you're sure you really want multiple decks to stay in sync with regard to their fields and flashcard templates.)
