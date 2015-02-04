@@ -8,9 +8,9 @@ In the main Anki window, click either Browse or Deck, then Add, and the Add Note
 
 ## Word cards
 
-To create a set of Word flashcards, click the box next to "Type" (circled in brown above) and select "Word". Then fill in the following boxes (fields):
+To create a Word flashcard, click the box next to "Type" (circled in brown above) and select "Word". Then fill in the following boxes (which are known as 'fields'):
 
-* Click inside the box next to where it says "Lex Audio" or "Audio". You can either (a) record it right then using the red button, or (b) use the paper clip button to select an existing file. (Buttons circled in blue above.)
+* Click in the fields labeled "Lex Audio" or "Audio". You can either (a) record it right then using the red button, or (b) use the paper clip button to select an existing file. (Buttons circled in blue above.)
 
 To (a) record it right then, click the record button, as shown above. When you are finished recording, click "Stop". The resulting filename will consist of random characters, and the new file will be stored in your [[%userprofile%/Documents/Anki/User 1/collection.media]] folder. You can rename it if you do so in both the field and in the actual file's name; but if you find yourself doing this very often, it would be more efficient to use recording software such as Audacity to create the files in `collection.media` with the names you want, and then paste those names in using using the syntax that Anki expects.
 
@@ -24,7 +24,7 @@ TIP: to listen to the audio, click the "Cards..." button and pick any card type 
 
 * Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
-* Click inside the box next to where it says "Picture". Then click on the same paper clip icon as described for audio above. Follow the same steps, but choose a picture file rather than an audio file. Rather than showing the filename, Anki will show the picture itself. To view/edit what data is actually being stored in the field, click the dropdown button, then "Edit HTML". The syntax for image files is `<img src="filename.png" />` , which is the standard HTML syntax for displaying an image.
+* Click in the field labeled "Picture". Then click on the same paper clip icon as described for audio above. Follow the same steps, but choose a picture file rather than an audio file. Rather than showing the filename, Anki will show the picture itself. To view/edit what data is actually being stored in the field, click the dropdown button, then "Edit HTML". The syntax for image files is `<img src="filename.png" />` , which is the standard HTML syntax for displaying an image.
 
 [[images/addPicture.png]]
 
@@ -36,7 +36,7 @@ TIP: If a Note record has media, make it a habit to always tag it indicating whe
 
 To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentence". The steps are the same as for a "Word" card, except that the data fields are different:
 
-* Click inside "Example Audio" or "Audio". You can either (a) record it right then using the red record button, or (b) use the paper clip button to select a file to use. (See screenshot above.)
+* Click in the field labeled "Example Audio" or "Audio". You can either (a) record it right then using the red record button, or (b) use the paper clip button to select a file to use. (See screenshot above.)
 
 * If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
 
