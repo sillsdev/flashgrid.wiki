@@ -117,7 +117,7 @@ Drilling with FlashGrid, you'll get the same testing card from queue, in the sam
 
 With FlashGrid installed, start studying in the usual way: Launch Anki, click on the name of the deck, then click "Study Now". For the next flashcard in the queue, Anki itself displays the front of the flashcard and plays any audio it might have. But immediately after, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. All except one will be from random "flak cards" that FlashGrid selects. 
 
-[[images/jpnJpnToEng2Grid.png.png]]
+[[images/jpnJpnToEng2Grid.png]]
 
 Click on the one that corresponds to the card front shown on the left, or type its letter. The popup window will close, and the main window will advance just as if you had clicked Anki's "Show Answer" button (see above).
 To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. 
