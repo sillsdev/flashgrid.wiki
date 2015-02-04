@@ -71,7 +71,7 @@ If you intend to keep editing the source data, and the data is in an XML file (s
 
 1. Alicia is in the same course and does the same thing (bad!), except that her data is for Swahili.
 
-1. When Rob needs help, he decides to export his deck and send it to his instructor, Joe. If Joe double-clicks on the APKG file, Anki will merge Rob's French records into the official 'source deck'. (Bad!)
+1. When Rob needs help, he decides to export his deck and send it to his instructor, Joe. If Joe double-clicks on the APKG file, Anki will merge Rob's French records into the official 'template deck'. (Bad!)
 
 1. Alicia wants to learn French as well, so Rob exports his deck and shares it with her. When Alicia double-clicks the APKG file, Anki will merge Rob's French records into her Swahili records. (Bad!)
 
@@ -92,10 +92,10 @@ https://ankiweb.net/shared/info/1696860493
 
 ## Drill in Anki with FlashGrid on
 
-With FlashGrid installed, start studying in the usual way: launch Anki, click on the name of the deck, then click "Study Now". FlashGrid can be toggled off and on while Anki is running, but it will always be turned on after restarting Anki.
+With FlashGrid installed, start studying in the usual way: launch Anki, click on the name of the deck, then click "Study Now". FlashGrid can be toggled off and on while Anki is running, but it will always be turned on by default after restarting Anki.
+
+[[images/menuItems.png]]
 
 For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. At that point, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. Click on the one that corresponds to the card front in question and the window will close, and the main window will advance as if you had clicked Anki's Show Answer button.
 
 To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
-
-[[images/menuItems.png]]
