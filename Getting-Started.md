@@ -31,7 +31,7 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
 1. Use the "Create Deck" button to create and name a new deck
 
-[[images/createDeck.png]]
+  [[images/createDeck.png]]
 
 1. Learn what Note Types are available. You can do this in either of two ways: 
 
@@ -45,15 +45,13 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
 
-1. Create a new record, selecting the Note Type mentioned in the previous step. 
-
-1. Select or clone an appropriate Note Type. Enter data and associated media filenames into the new record. Make sure that matching media files are in your <%userprofile%\Documents\Anki\User 1\collection.media> folder.
+1. Create a new record (Browse, Add), selecting the Note Type mentioned in the previous step. Enter data and associated media filenames into the new record. If you are [[creating multimedia flashcards|Creating-multimedia-flashcards]], make sure that there are matching media files in your `%userprofile%\Documents\Anki\User 1\collection.media` folder.
 
 1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid.
 
 ### (c) Getting started by cloning someone else's exported deck
 
-This is a way of jump-starting your own deck by cloning the other deck's note types (i.e. fields and flashcard templates) and data. This is mainly
+This is a way of jump-starting your own deck by cloning the other deck's Note Types (see above) and also [[Getting-started-by-cloning-an-existing-deck]]. This is mainly useful when receiving a generic deck that already includes some images, and meanings in a common language such as English.
 
 ### (d) Getting started by pulling external data into Anki
 
