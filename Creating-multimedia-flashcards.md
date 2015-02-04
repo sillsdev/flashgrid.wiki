@@ -6,7 +6,7 @@ Click Add in the main Anki window, and the Add Notes dialog will appear. For lan
 
 ## Word cards
 
-To create a set of Word flashcards, click the box next to "Type" [Screenshot with note type selection box circled] and select "Word". Then fill in the following boxes (fields):
+To create a set of Word flashcards, click the box next to "Type" ![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) and select "Word". Then fill in the following boxes (fields):
 
 * Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
