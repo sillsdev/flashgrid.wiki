@@ -29,15 +29,21 @@ This has the lowest learning curve because the images, audio, and card designs h
 
 Creating your own records/flashcards from scratch is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|http://ankisrs.net/docs/manual.html]] for a full reference on how to do the following:
 
-1. Create and name a new deck
+1. Use the "Create Deck" button to create and name a new deck
+
+[[images/createDeck.png]]
 
 1. Learn what Note Types are available. You can do this in either of two ways: 
 
-  1.1 Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
+  (a) Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
 
-  1.1 OR, go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
+  (b) Go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
 
-1. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new Note Type for your deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. The cloning will enable you to tweak the settings used by this particular deck's records without affecting other decks. NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
+  [[images/noteTypes.png]]
+
+1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. 
+
+  NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
 
 1. Create a new record, selecting the Note Type mentioned in the previous step. 
 
