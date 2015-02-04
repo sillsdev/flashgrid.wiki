@@ -1,3 +1,7 @@
+The way you interact with FlashGrid is that it pops up a dialog like this every time Anki shows you a flashcard during a practice sessions:
+
+![indopublicdomainimages](https://cloud.githubusercontent.com/assets/2960858/6032480/317e6278-abcf-11e4-8e38-e30f6a0bedc7.png)
+
 FlashGrid is designed to work with any Anki deck, provided that it makes sense to select among card backs after looking at a card front. There can be great variation in flashcard designs across decks, so FlashGrid uses the same code that Anki itself does for displaying the cards, with these caveats:
 
 * It tries to shrink cards down to fit better into a grid, mainly by reducing image size. If you can reduce the font sizes used in your cards, that can help too.
