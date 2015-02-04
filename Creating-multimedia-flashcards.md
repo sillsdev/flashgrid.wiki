@@ -34,7 +34,7 @@ TIP: If a Note record has media, make it a habit to always tag it indicating whe
 
 ## Sentence Cards
 
-To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentence". The steps are the same as for a "Word" card, except that the data fields are different:
+To create a sentence card, click the box next to "Type" and select "Sentence". The steps are the same as for a "Word" card, except that the data fields are different:
 
 * Click in the field labeled "Example Audio" or "Audio". You can either (a) record it right then using the red record button, or (b) use the paper clip button to select a file to use. (See screenshot above.)
 
