@@ -33,6 +33,8 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   [[images/createDeck.png]]
 
+  ![createdeck](https://cloud.githubusercontent.com/assets/2960858/6034606/5b83e690-abea-11e4-8c6d-018b9c7b375c.png)
+
 1. Learn what Note Types are available. You can do this in either of two ways: 
 
   (a) Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
@@ -40,6 +42,8 @@ Creating your own records/flashcards from scratch is the best way to really lear
   (b) Go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
 
   [[images/noteTypes.png]]
+
+  ![notetypes](https://cloud.githubusercontent.com/assets/2960858/6034607/5b83fd06-abea-11e4-8f1a-b8ce7b8dcb27.png)
 
 1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. See "What not to do", below.
 
