@@ -56,6 +56,12 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   [[images/createNote.png]]
 
+1. Make sure that Anki will generate the desired flashcards as notes are created. To do this, click the "Cards..." button. (It is available under Tools, Manage Note Types, and any time you're editing in Browse view.) Each tab represents a flashcard. Polish up the first tab first, making sure that your fields are showing in the right places. The syntax for displaying a field's data is `{{FieldName}}`. Once you're satisfied with the first card template, then delete/edit/create others as needed. 
+
+The top and bottom areas are mainly for content and labels, and they accept either plain text or HTML. You can do some HTML formatting there by using `<span>` tags, as in `<span style="font-size: 26px">my text</span>`. The middle editable area, 'Styling', is for formatting that is shared across all cards of this note type. This formatting is described using the style language of the web, CSS (Cascading Style Sheets).
+
+[[images/cardTemplateLiftWord.png]]
+
 1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid. Go to Browse to see the results. There's one row per Card, so typically multiple rows per Note, and you can edit the Note by selecting *any* of its rows. Here's a single note with four auto-generated flashcards; for more detail, see [Anki Overview]
 
   [[images/notesAndRecordsMarked.png]]
@@ -95,13 +101,13 @@ Now that you have some data, it's time to see how Anki works out of the box. Lau
 
   [[images/jpnJpnToEng2.png]]
 
-  Think of the answer, then click Show Answer, and Anki will show you the back of the card.
+  Think of the answer, then click Show Answer, and Anki will show you the back of the card. If you got it wrong, click "Again"; otherwise click one of the other buttons. 
   
   [[images/jpnJpnToEng2Back.png]]
 
 ## Install FlashGrid
 
-As with any Anki addon, all you need to do is tell Anki the addon's ID number, and then restart Anki once it has finished downloading and installing it.
+As with any Anki addon, all you need to do is tell Anki the addon's ID number (Tools, Addons, Browse and Install), and then restart Anki once it has finished downloading and installing it.
 
 The ID number for FlashGrid: 1696860493 
 
@@ -109,7 +115,7 @@ https://ankiweb.net/shared/info/1696860493
 
 ## Drill in Anki with FlashGrid on
 
-Drilling with FlashGrid, you'll get the same testing card from queue, in the same order. But you'll interact with it more visually. It's essentially an alternative way of clicking the "Show Answer" button. (For details, see [[The main display]].)
+Drilling with FlashGrid, you'll get the same testing card from the queue, so FlashGrid has no effect on which card front you'll be shown. But you'll interact with it differently--more visually. It's essentially an alternative way of clicking the "Show Answer" button. (For details, see [[The main display]].)
 
 With FlashGrid installed, start studying in the usual way: Launch Anki, click on the name of the deck, then click "Study Now". For the next flashcard in the queue, Anki itself displays the front of the flashcard and plays any audio it might have. But immediately after, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. All except one will be from random "flak cards" that FlashGrid selects. 
 
@@ -121,4 +127,3 @@ To ignore the grid for a given card, press Esc or click the X button. You can th
 To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
 [[images/menuItems.png]]
-
