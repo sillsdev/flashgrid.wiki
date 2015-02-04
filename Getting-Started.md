@@ -11,7 +11,7 @@ Check and see whether there is already a shared deck for the language you want t
 
 TIP: Whichever method you use, make sure your card's back doesn't include info from the front, since that would give away the answer. Since quite a few decks do include the front as the first part of the back, FlashGrid attempts to not display any data found on the card back, up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
 
-### (a) Getting started with a shared deck
+### (a) Getting started with someone else's shared deck
 
 This has the lowest learning curve because the images, audio, and card designs have already been done. However, there is wide variation in the quality and complexity of decks that people have shared. 
 
@@ -27,19 +27,35 @@ This has the lowest learning curve because the images, audio, and card designs h
 
 ### (b) Getting started with an empty deck
 
-This is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|http://ankisrs.net/docs/manual.html]] for a full reference on how to do the following:
+Creating your own records/flashcards from scratch is the best way to really learn how Anki works. See the [[Anki Overview]] page for a quick reference, and the [[Anki manual|http://ankisrs.net/docs/manual.html]] for a full reference on how to do the following:
 
 1. Create and name a new deck
 
-1. Select or create an appropriate Note Type
+1. Learn what Note Types are available. You can do this in either of two ways: 
 
-1. Create a new record of that Note Type. Do this at least four times so you can fill a 2x2 grid.
+1.1 Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
 
-1. Enter data into that record, and associated media filenames. Make sure that matching media files are in your <%userprofile%\Documents\Anki\User 1\collection.media> folder.
+1.1 OR, go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
 
-### (c) Getting started by pulling external data into Anki
+1. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new Note Type for your deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. The cloning will enable you to tweak the settings used by this particular deck's records without affecting other decks. NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
 
-If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] .
+1. Create a new record, selecting the Note Type mentioned in the previous step. 
+
+1. Select or clone an appropriate Note Type. Enter data and associated media filenames into the new record. Make sure that matching media files are in your <%userprofile%\Documents\Anki\User 1\collection.media> folder.
+
+1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid.
+
+### (c) Getting started by cloning someone else's exported deck
+
+This is a way of jump-starting your own deck by cloning the other deck's note types (i.e. fields and flashcard templates) and data. This is mainly
+
+### (d) Getting started by pulling external data into Anki
+
+You can use [FlashGrab](https://ankiweb.net/shared/info/915685712) to pull your data from an XML file (such as a LIFT file). This allows you to do all of your data editing outside of Anki (e.g. in WeSay or FLEx) and periodically one-way-sync the data. It's best to set this up after you are comfortable with how Anki works and how a deck's data is set up.
+
+WARNING: For a given deck, you can *either* do *all* your editing in Anki or *none* of it there. FlashGrab will silently overwrite any edits you do make to that deck in Anki.
+
+If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead.
 
 If you intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
 
