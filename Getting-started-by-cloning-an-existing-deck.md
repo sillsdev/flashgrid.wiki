@@ -22,14 +22,28 @@ Here's the proper way to 'fork' a deck.
 
 1. Click to select the newly imported deck, then go to Tools, "Copy deck..." Usually, you should choose to "Clone All" note types.
 
-  Choose "Clone All" for all note types unless you are sure that you want changes made to one note type (on any computer) to affect both decks (on all computers). See [[Getting started]] for details. Usually, you don't want multiple decks to stay exactly in sync with regard to their fields and flashcard templates. (For example, deleting a field would impact multiple decks.)
+  [[images/cloneOrShare.png]]
+
+  Choose "Clone All" to clone all note types unless you are sure that you want changes that are made to a note type (on any computer) to affect both decks (on all computers). See [[Getting started]] for details. Usually, you don't want multiple decks to stay exactly in sync with regard to their fields and flashcard templates. (For example, deleting a field would impact multiple decks.)
+
+  [[images/doneCloning.png]]
 
 1. On the main screen (click "Decks" to return there), you should now see a new deck with a unique name. Click the dropdown button on the right to rename it to something useful.
 
+  [[images/renamingDeck.png]]
+
 1. Likewise, if you chose to clone any note types, go to Tools, Manage Note types and give them helpful names, such as ArabicWord and ArabicSentence.
 
-1. Optionally, use the dropdown button to delete your copy of the instructor's deck, and then use Tools, Manage Note Types to delete its Note Type(s).
+  [[images/renamingNoteType.png]]
 
-1. Optionally, you may want to first [disable](disable-or-enable-cards) all the copied cards, and only enable them once you've entered useful data into them.
+1. Optionally, use the dropdown button to delete your copy of the instructor's deck. (And then use Tools, Manage Note Types to delete its Note Types.)
 
-1. Start editing and [creating Notes](Creating-a-card).
+  [[images/deletingDeck.png]]
+
+  [[images/deletingDeck2.png]]
+
+  [[images/deletingNoteType.png]]
+
+1. Optionally, you may want to initially [disable](disable-or-enable-cards) all the copied cards, and only enable them once you've actually entered useful data into them.
+
+1. Start editing and [creating Notes](Creating-a-card), and practicing with the flashcard that get generated. See [[Getting Started]].

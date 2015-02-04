@@ -58,9 +58,9 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
 1. Make sure that Anki will generate the desired flashcards as notes are created. To do this, click the "Cards..." button. (It is available under Tools, Manage Note Types, and any time you're editing in Browse view.) Each tab represents a flashcard. Polish up the first tab first, making sure that your fields are showing in the right places. The syntax for displaying a field's data is `{{FieldName}}`. Once you're satisfied with the first card template, then delete/edit/create others as needed. 
 
-The top and bottom areas are mainly for content and labels, and they accept either plain text or HTML. You can do some HTML formatting there by using `<span>` tags, as in `<span style="font-size: 26px">my text</span>`. The middle editable area, 'Styling', is for formatting that is shared across all cards of this note type. This formatting is described using the style language of the web, CSS (Cascading Style Sheets).
+  The top and bottom areas are mainly for content and labels, and they accept either plain text or HTML. You can do some HTML formatting there by using `<span>` tags, as in `<span style="font-size: 26px">my text</span>`. The middle editable area, 'Styling', is for formatting that is shared across all cards of this note type. This formatting is described using the style language of the web, CSS (Cascading Style Sheets).
 
-[[images/cardTemplateLiftWord.png]]
+  [[images/cardTemplateLiftWord.png]]
 
 1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid. Go to Browse to see the results. There's one row per Card, so typically multiple rows per Note, and you can edit the Note by selecting *any* of its rows. Here's a single note with four auto-generated flashcards; for more detail, see [Anki Overview]
 
