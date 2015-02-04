@@ -2,11 +2,11 @@
 
 FlashGrid is an addon (a.k.a extension, plugin) for the popular flashcard program Anki. It adds the ability to drill by selecting from a grid (similar to the grids used in Rosetta Stone or Vocabulary Manager). It displays the Front of the card on the left, and a grid of card Backs on the right. Clicking on the correct card in the grid is equivalent to clicking on Show Answer in Anki.
 
-[[images/jpnEngToJpnGrid.png]]
-
-Please check out the [[Screenshots]] first to see what FlashGrid provides and how it should look.
+Please check out the [[Screenshots oage|The-main-display]] first to see what FlashGrid provides and how it should look.
 
 TIP: If you've not used Anki before, please [[get comfortable with it first|Anki Overview]] so you'll understand what Anki does and what the addon does--especially if you encounter any issues.
+
+[[images/jpnEngToJpnGrid.png]]
 
 Download:
 
@@ -17,7 +17,7 @@ Download:
 
 * Shared decks: <https://ankiweb.net/shared/decks/images>
 
-* FlashGrab addon, for FLEx/WeSay users: 915685712 (<https://ankiweb.net/shared/info/915685712>)
+* FlashGrab addon, for one-way sync from XML; e.g. FLEx/WeSay users can use FlashGrab to pull data from their lexicon: 915685712 (<https://ankiweb.net/shared/info/915685712>)
 
 Open source is freely available under the same license as Anki. Created by Jonathan Coombs (SIL International 2015).
 

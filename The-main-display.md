@@ -1,8 +1,14 @@
+The way you interact with FlashGrid is that it pops up a dialog like this one every time Anki shows you a flashcard during a practice session. In this case the front of the card is just some audio that is automatic played, and the back has an image and written meaning. FlashGrid randomly selects three other card backs of the same flashcard type, so that you have to decide which one to click.
+
+![indopublicdomainimages](https://cloud.githubusercontent.com/assets/2960858/6032480/317e6278-abcf-11e4-8e38-e30f6a0bedc7.png)
+
+Once you've clicked on the correct card back, the dialog disappears and Show Answer is pressed automatically.
+
 FlashGrid is designed to work with any Anki deck, provided that it makes sense to select among card backs after looking at a card front. There can be great variation in flashcard designs across decks, so FlashGrid uses the same code that Anki itself does for displaying the cards, with these caveats:
 
 * It tries to shrink cards down to fit better into a grid, mainly by reducing image size. If you can reduce the font sizes used in your cards, that can help too.
 
-* For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away, so it tries to only display the actual back.
+* For some decks, the back of a card is "Front + horizontal line + Back" since you've already seen the front anyway. In FlashGrid, this would give everything away and use too much space, so it tries to only display the actual card back.
 
 The Japanese deck shown below has five types of cards total (I've color-coded them for clarity). It has two record types ('note types): a Sentence has two card templates, and a Vocabulary item has three. So, Anki will auto-generate either two or three cards for each record.
 
