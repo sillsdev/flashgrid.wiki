@@ -6,13 +6,20 @@ Click Add in the main Anki window, and the Add Notes dialog will appear. For lan
 
 ## Word cards
 
-To create a set of Word flashcards, click the box next to "Type" ![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) and select "Word". Then fill in the following boxes (fields):
+To create a set of Word flashcards, click the box next to "Type" and select "Word". 
+![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) 
+
+Then fill in the following boxes (fields):
 
 * Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
-To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
+To a) record it right then, click the record button icon shown here. ![Word Record Button Circled](https://cloud.githubusercontent.com/assets/8202724/6044506/4d76cf76-ac59-11e4-94ec-492fd90ebf31.PNG). 
 
-To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
+When you are finished recording, click "Stop".
+
+To b) select a file to use, click on the paper clip icon shown here. ![Word Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044508/4d77d61e-ac59-11e4-9383-d2ee239ca441.PNG)
+
+Find the audio you want to insert, select it, and then click "Open". 
 
 * If you have a written form, you can type it in the box next to where it says "Lexeme Form" or "Word".
 
@@ -24,13 +31,19 @@ To b) select a file to use, click on the paper clip icon shown here [Screenshot 
 
 ## Sentence Cards
 
-To create a sentence card, click the box next to "Type" [Screenshot with note type selection box circled] and select "Sentences". Then fill in the following boxes (fields):
+To create a sentence card, click the box next to "Type" and select "Sentences". ![Sentence Note Type Box Circled](https://cloud.githubusercontent.com/assets/8202724/6044503/4d67f8ca-ac59-11e4-977e-edd778187aa4.PNG)
+
+Then fill in the following boxes (fields):
 
 * Click inside the box next to where it says "Example Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
 
-To a) record it right then, click the record button icon shown here [Screenshot with the record button circled]. When you are finished recording, click "Stop".
+To a) record it right then, click the record button icon shown here. ![Sentence Record Button Circled](https://cloud.githubusercontent.com/assets/8202724/6044504/4d7589e0-ac59-11e4-9417-1da5b31cf369.PNG) 
 
-To b) select a file to use, click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the audio you want to insert, select it, and then click "Open". 
+When you are finished recording, click "Stop".
+
+To b) select a file to use, click on the paper clip icon shown here. ![Sentence Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044505/4d76aadc-ac59-11e4-8aa4-2abf5674017f.PNG)
+
+Find the audio you want to insert, select it, and then click "Open". 
 
 * If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
 
