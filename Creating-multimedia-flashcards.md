@@ -6,8 +6,7 @@ Click Add in the main Anki window, and the Add Notes dialog will appear. For lan
 
 ## Word cards
 
-To create a set of Word flashcards, click the box next to "Type" and select "Word". 
-![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) 
+To create a set of Word flashcards, click the box next to "Type" and select "Word". ![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) 
 
 Then fill in the following boxes (fields):
 
@@ -25,7 +24,9 @@ Find the audio you want to insert, select it, and then click "Open".
 
 * Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
-* Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here [Screenshot with paper clip circled]. Find the picture you want to insert, select it, and then click "Open". 
+* Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here. ![Word Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044508/4d77d61e-ac59-11e4-9383-d2ee239ca441.PNG) 
+
+Find the picture you want to insert, select it, and then click "Open". 
 
 * Enter any relevant tags in the Tags box, separated by spaces. For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`
 
