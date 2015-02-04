@@ -12,9 +12,9 @@ To create a set of Word flashcards, click the box next to "Type" (circled in bro
 
 * Click inside the box next to where it says "Lex Audio" or "Audio". You can either (a) record it right then using the red button, or (b) use the paper clip button to select an existing file. (Buttons circled in blue above.)
 
-To (a) record it right then, click the record button, as shown above. When you are finished recording, click "Stop".
+To (a) record it right then, click the record button, as shown above. When you are finished recording, click "Stop". The resulting filename will consist of random characters, and the new file will be stored in your [[%userprofile%/Documents/Anki/User 1/collection.media]] folder. You can rename it if you do so in both the field and in the actual file's name; but if you find yourself doing this very often, it would be more efficient to use recording software such as Audacity to create the files in `collection.media` with the names you want, and then paste those names in using using the syntax that Anki expects.
 
-To (b) select a file to use, click on the paper clip button, then use the standard file-choosing dialog to find and select the audio you want to insert. Click "Open". The filename will be entered into the data field using Anki's standard syntax for audio files, `[sound:filename.mp3]]`
+To (b) select a file to use, click on the paper clip button, then use the standard file-choosing dialog to find and select the audio you want to insert. Click "Open". The filename will be entered into the data field using Anki's standard pattern/syntax for audio files, `[sound:filename.mp3]]` , and the file itself will be copied to your `collection.media` folder.
 
 TIP: to listen to the audio, click the "Cards..." button and pick any card type that includes the field you jut added audio to.
 
