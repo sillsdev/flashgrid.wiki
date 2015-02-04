@@ -1,15 +1,16 @@
-# Getting started on language learning with Anki
+# Getting started on language learning with Anki and FlashGrid
 
 ## Install Anki
 
+Anki can be downloaded from [http://ankisrs.net]. There is also a [manual|http://ankisrs.net/docs/manual.html] there which is very useful. Getting familiar with that document is important if you want to really understand Anki.
+
 ## Get a deck with some data
 
-To really experience Anki and FlashGrid, it's best to start by downloading a high-quality shared deck that includes both images and audio. Or, you can [[create your own|Getting Started]]
+To fully experience Anki and FlashGrid, it's best to start by downloading a high-quality shared deck that includes both images and audio. To check and see whether there is already a shared deck for the language you want to learn, try searching for that language at [[https://ankiweb.net/shared/decks/]]. You can also create your own deck from scratch or possibly from a template deck.
 
-Check and see whether there is already a shared deck for the language you want to learn:
+TIP: Whichever method you use, make sure your card's back doesn't include info from the front, since that would give away the answer when using FlashGrid. Since quite a few decks do include the front as the first part of the back--usually followed by a horizontal line--FlashGrid attempts to not display any data found on the card back, up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
 
-
-TIP: Whichever method you use, make sure your card's back doesn't include info from the front, since that would give away the answer. Since quite a few decks do include the front as the first part of the back, FlashGrid attempts to not display any data found on the card back, up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
+[images/awSearchJapaneseCore.png]
 
 ### (a) Getting started with someone else's shared deck
 
@@ -23,7 +24,9 @@ This has the lowest learning curve because the images, audio, and card designs h
 
 * The [[ASL Browser|https://ankiweb.net/shared/decks/ASL]] deck is good if you disable the "Reverse" card. The Front of each card is a video clip.)
 
-* The [[Indonesian vocabulary - over 500 multi-sided cards|https://ankiweb.net/shared/decks/Indonesian%20Vocab]] deck is one person's informal study deck, but it has been tweaked to display well in FlashGrid and it has both audio and images.
+* The [[Indonesian vocabulary - over 500 multi-sided cards|https://ankiweb.net/shared/decks/Indonesian%20Vocab]] deck is one person's informal study deck (mainly for words that were harder to learn), but it has been tweaked to display well in FlashGrid, and it has both audio and images.
+
+  TIP: Disabling (suspending) all the cards, then using tags to enable just the lev1 cards initially, is a good way to focus on easier words first. Try adding and tagging your own cards.
 
 ### (b) Getting started with an empty deck
 
@@ -45,17 +48,25 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   ![notetypes](https://cloud.githubusercontent.com/assets/2960858/6034607/5b83fd06-abea-11e4-8f1a-b8ce7b8dcb27.png)
 
-1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. See "What not to do", below.
+  [[images/noteTypesWord.png]]
 
-  NOTE: If you only intend to use someone else's deck design (its fields and card templates, not its actual data), you'll still need to first temporarily import their deck (from an APKG file). This will make all of that deck's Note Types available to you. (You can then delete the imported deck if you like.)
+1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic, or one from your instructor) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. See "What not to do", below.
 
-1. Create a new record (Browse, Add), selecting the Note Type mentioned in the previous step. Enter data and associated media filenames into the new record. If you are [[creating multimedia flashcards|Creating-multimedia-flashcards]], make sure that there are matching media files in your `%userprofile%\Documents\Anki\User 1\collection.media` folder.
+  NOTE: If you only intend to use someone else's deck design (its fields and card templates, not its actual data), you'll still need to first temporarily import their deck (from an APKG file). This will make all of that deck's Note Types available to you. (You can then delete the imported deck if you like. After cloning the Note Types, you can delete those as well.)
 
-1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid.
+  [images/cloneNoteType.png]
 
-### (c) Getting started by cloning someone else's exported deck
+1. Create a new record (click Browse or Deck at the top, then Add), selecting the Note Type mentioned in the previous step. Enter data into the new record's fields. If you are [[creating multimedia flashcards|Creating-multimedia-flashcards]], make sure that there are matching media files in your `%userprofile%\Documents\Anki\User 1\collection.media` folder.
 
-This is a way of jump-starting your own deck by cloning the other deck's Note Types (see above) and also [[cloning all of the deck's Notes|Getting-started-by-cloning-an-existing-deck]]. This is mainly useful when receiving a generic deck that already includes some images, and meanings in a common language such as English.
+  [images/createNote.png]
+
+1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid. Go to Browse to see the results. There's one row per Card, so typically multiple rows per Note, and you can edit the Note by selecting *any* of its rows. Here's a single note with four auto-generated flashcards; for more detail, see [Anki Overview]
+
+  [images/notesAndRecordsMarked.png]
+
+### (c) Getting started by cloning someone else's exported deck ('deck template')
+
+This is a way of jump-starting your own deck by cloning the other deck's Note Types (see above) and also [[cloning all of the deck's Notes|Getting-started-by-cloning-an-existing-deck]]. Cloning the notes is mainly useful when receiving a generic deck that already includes some images and some meanings in a common language such as English.
 
 ### (d) Getting started by pulling external data into Anki
 
@@ -63,9 +74,7 @@ You can use [FlashGrab](https://ankiweb.net/shared/info/915685712) to pull your 
 
 WARNING: For a given deck, you can *either* do *all* your editing in Anki or *none* of it there. FlashGrab will silently overwrite any edits you do make to that deck in Anki.
 
-If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead.
-
-If you intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
+If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead. But if you do intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
 
 ### An Example of what not to do:
 
@@ -84,7 +93,15 @@ If you intend to keep editing the source data, and the data is in an XML file (s
 
 ## Drill a bit with plain Anki and no FlashGrid
 
-Now that you have some data, it's time to see how Anki works out of the box. Launch Anki, click on the name of the deck, then click "Study Now". You may want to first use the settings dropdown to specify things such as the number of new cards per day.
+Now that you have some data, it's time to see how Anki works out of the box. Launch Anki, click on the name of the deck, then click "Study Now". (You may want to first use the settings dropdown to specify things such as the number of new cards per day.)
+
+  Anki will show you the next card from the queue. If you don't have FlashGrid enabled, you'll see just the front of the card.
+
+  [images/jpnJpnToEng2.png]
+
+  Think of the answer, then click Show Answer, and Anki will show you the back of the card.
+  
+  [images/jpnJpnToEng2Back.png]
 
 ## Install FlashGrid
 
@@ -96,10 +113,17 @@ https://ankiweb.net/shared/info/1696860493
 
 ## Drill in Anki with FlashGrid on
 
-With FlashGrid installed, start studying in the usual way: launch Anki, click on the name of the deck, then click "Study Now". FlashGrid can be toggled off and on while Anki is running, but it will always be turned on by default after restarting Anki.
+Drilling with FlashGrid, you'll get the same testing card from queue, in the same order. But you'll interact with it more visually. It's essentially an alternative way of clicking the "Show Answer" button.
+
+With FlashGrid installed, start studying in the usual way: Launch Anki, click on the name of the deck, then click "Study Now". For the next flashcard in the queue, Anki itself displays the front of the flashcard and plays any audio it might have. But immediately after, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. All except one will be from random "flak cards" that FlashGrid selects. 
+
+[[images/jpnJpnToEng2Grid.png.png]]
+
+Click on the one that corresponds to the card front shown on the left, or type its letter. The popup window will close, and the main window will advance just as if you had clicked Anki's "Show Answer" button (see above).
+To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. 
+
+To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
 [[images/menuItems.png]]
 
-For a given flashcard, Anki itself will display the front of the flashcard and play any audio it might have. At that point, the FlashGrid addon pops up its own window and displays the card **front** again (without replaying the audio) on the left side. On the right side it displays a 2x2 (or 3x3) grid of card **backs**. Click on the one that corresponds to the card front in question and the window will close, and the main window will advance as if you had clicked Anki's Show Answer button.
 
-To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
