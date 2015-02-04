@@ -24,13 +24,13 @@ TIP: to listen to the audio, click the "Cards..." button and pick any card type 
 
 * Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
-* Click inside the box next to where it says "Picture". Then click on the same paper clip icon as described for audio above. Follow the same steps, but choose a picture file rather than an audio file. Rather than showing the filename, Anki will show the picture itself. To view/edit what data is actually being stored in the field, click the dropdown button, then "Edit HTML". The syntax for image files is `<img src="filename.png" />`
+* Click inside the box next to where it says "Picture". Then click on the same paper clip icon as described for audio above. Follow the same steps, but choose a picture file rather than an audio file. Rather than showing the filename, Anki will show the picture itself. To view/edit what data is actually being stored in the field, click the dropdown button, then "Edit HTML". The syntax for image files is `<img src="filename.png" />` , which is the standard HTML syntax for displaying an image.
 
 [[images/addPicture.png]]
 
 * Enter any relevant tags in the Tags box, separated by spaces. (Circled in brown above.) For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`.
 
-TIP: Make it a habit to always tag a Note record indicating whether its media files are copyrighted or in the public domain. (It's best not to mix the two in the same record. If you do so, try using distinct tags such as pubDomainImg and pubDomainAud, and then don't use pubDomain at all.)
+TIP: If a Note record has media, make it a habit to always tag it indicating whether its media files are copyrighted or in the public domain. (It's best not to mix the two in the same record--e.g. a copyrighted image and public-domain audiorecording. If you do so, try using distinct tags such as pubDomainImg and pubDomainAud, and then don't use pubDomain at all. Ditto for copyrImg, etc.)
 
 ## Sentence Cards
 
