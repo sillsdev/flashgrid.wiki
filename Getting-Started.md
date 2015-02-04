@@ -41,9 +41,9 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   [[images/noteTypes.png]]
 
-1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. 
+1. Clone a Note Type. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new one for your own deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. This cloning will enable you to tweak the settings used by one deck's records without affecting other decks. See "What not to do", below.
 
-  NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
+  NOTE: If you only intend to use someone else's deck design (its fields and card templates, not its actual data), you'll still need to first temporarily import their deck (from an APKG file). This will make all of that deck's Note Types available to you. (You can then delete the imported deck if you like.)
 
 1. Create a new record (Browse, Add), selecting the Note Type mentioned in the previous step. Enter data and associated media filenames into the new record. If you are [[creating multimedia flashcards|Creating-multimedia-flashcards]], make sure that there are matching media files in your `%userprofile%\Documents\Anki\User 1\collection.media` folder.
 
@@ -51,7 +51,7 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
 ### (c) Getting started by cloning someone else's exported deck
 
-This is a way of jump-starting your own deck by cloning the other deck's Note Types (see above) and also [[Getting-started-by-cloning-an-existing-deck]]. This is mainly useful when receiving a generic deck that already includes some images, and meanings in a common language such as English.
+This is a way of jump-starting your own deck by cloning the other deck's Note Types (see above) and also [[cloning all of the deck's Notes|Getting-started-by-cloning-an-existing-deck]]. This is mainly useful when receiving a generic deck that already includes some images, and meanings in a common language such as English.
 
 ### (d) Getting started by pulling external data into Anki
 
@@ -62,6 +62,21 @@ WARNING: For a given deck, you can *either* do *all* your editing in Anki or *no
 If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead.
 
 If you intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
+
+### An Example of what not to do:
+
+1. Rob is taking an online course on how to learn languages, and he receives a deck (the 'source deck') from Dr. Joe Smith. The deck contains Note records of type Word, and also notes of type Sentence. (Good)
+
+1. Rob edits some of those existing notes (bad!), adding data for French.
+
+1. Alicia is in the same course and does the same thing (bad!), except that her data is for Swahili.
+
+1. When Rob needs help, he decides to export his deck and send it to his instructor, Joe. If Joe double-clicks on the APKG file, Anki will merge Rob's French records into the official 'source deck'. (Bad!)
+
+1. Alicia wants to learn French as well, so Rob exports his deck and shares it with her. When Alicia double-clicks the APKG file, Anki will merge Rob's French records into her Swahili records. (Bad!)
+
+1. Alicia manually fixes the data and keeps going. Then she notices that there are two 'new' Note Types (FrenchWord and FrenchSentence) because Joe had happened to rename his. She deletes each of those Note Types and "all its cards", not realizing that she's actually deleting most of her own data. (Bad!)
+
 
 ## Drill a bit with plain Anki and no FlashGrid
 
