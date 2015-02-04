@@ -10,7 +10,7 @@ To fully experience Anki and FlashGrid, it's best to start by downloading a high
 
 TIP: Whichever method you use, make sure your card's back doesn't include info from the front, since that would give away the answer when using FlashGrid. Since quite a few decks do include the front as the first part of the back--usually followed by a horizontal line--FlashGrid attempts to not display any data found on the card back, up to and including the first `<HR>` tag (horizontal rule). If no `<HR>` is found, the whole card back will be displayed.
 
-[images/awSearchJapaneseCore.png]
+[[images/awSearchJapaneseCore.png]]
 
 ### (a) Getting started with someone else's shared deck
 
@@ -36,8 +36,6 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
   [[images/createDeck.png]]
 
-  ![createdeck](https://cloud.githubusercontent.com/assets/2960858/6034606/5b83e690-abea-11e4-8c6d-018b9c7b375c.png)
-
 1. Learn what Note Types are available. You can do this in either of two ways: 
 
   (a) Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
@@ -45,8 +43,6 @@ Creating your own records/flashcards from scratch is the best way to really lear
   (b) Go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
 
   [[images/noteTypes.png]]
-
-  ![notetypes](https://cloud.githubusercontent.com/assets/2960858/6034607/5b83fd06-abea-11e4-8f1a-b8ce7b8dcb27.png)
 
   [[images/noteTypesWord.png]]
 
@@ -58,11 +54,11 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
 1. Create a new record (click Browse or Deck at the top, then Add), selecting the Note Type mentioned in the previous step. Enter data into the new record's fields. If you are [[creating multimedia flashcards|Creating-multimedia-flashcards]], make sure that there are matching media files in your `%userprofile%\Documents\Anki\User 1\collection.media` folder.
 
-  [images/createNote.png]
+  [[images/createNote.png]]
 
 1. Repeat the record-creation steps at least three more times, so that you can fill a 2x2 grid. Go to Browse to see the results. There's one row per Card, so typically multiple rows per Note, and you can edit the Note by selecting *any* of its rows. Here's a single note with four auto-generated flashcards; for more detail, see [Anki Overview]
 
-  [images/notesAndRecordsMarked.png]
+  [[images/notesAndRecordsMarked.png]]
 
 ### (c) Getting started by cloning someone else's exported deck ('deck template')
 
@@ -97,11 +93,11 @@ Now that you have some data, it's time to see how Anki works out of the box. Lau
 
   Anki will show you the next card from the queue. If you don't have FlashGrid enabled, you'll see just the front of the card.
 
-  [images/jpnJpnToEng2.png]
+  [[images/jpnJpnToEng2.png]]
 
   Think of the answer, then click Show Answer, and Anki will show you the back of the card.
   
-  [images/jpnJpnToEng2Back.png]
+  [[images/jpnJpnToEng2Back.png]]
 
 ## Install FlashGrid
 
