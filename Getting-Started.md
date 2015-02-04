@@ -17,13 +17,13 @@ This has the lowest learning curve because the images, audio, and card designs h
 
 <https://ankiweb.net/shared/decks/images> is a search that shows all shared decks that include images; note the counts in the Audio and Images columns. You can also sort by star rating. Here are a few that work well:
 
-* [[Japanese Core 2000 Step 01 Listening Sentence Vocab + Images|https://ankiweb.net/shared/info/4271439873]]
+* [[Japanese Core 2000 Step 01|https://ankiweb.net/shared/decks/Japanese%20Core]]
 
   TIP: this deck's font size is set very large (40 pt); try tweaking its card backs to use 18 pt instead: Tools, Manage Note Types, Cards, Back (bottom-left area).
 
-* foo
+* The [[ASL Browser|https://ankiweb.net/shared/decks/ASL]] deck is good if you disable the "Reverse" card. The Front of each card is a video clip.)
 
-* bar
+* The [[Indonesian vocabulary - over 500 multi-sided cards|https://ankiweb.net/shared/decks/Indonesian%20Vocab]] deck is one person's informal study deck, but it has been tweaked to display well in FlashGrid and it has both audio and images.
 
 ### (b) Getting started with an empty deck
 
@@ -33,9 +33,9 @@ Creating your own records/flashcards from scratch is the best way to really lear
 
 1. Learn what Note Types are available. You can do this in either of two ways: 
 
-1.1 Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
+  1.1 Go to Browse view and click the Add button. In the Type dropdown, choose promising types until you find one that has the kinds of fields and cards that you want. (When you click Choose, the new empty record will display two or more fields to be filled out, and you can click the "Cards..." button to see what the flashcards might look like.)
 
-1.1 OR, go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
+  1.1 OR, go to Tools, Manage Note Types and use the "Fields..." and "Cards..." buttons to see the existing designs.
 
 1. Usually, you shouldn't use the same Note Type across multiple decks, so you'll typically want to create a new Note Type for your deck before creating any cards. Under Tools, Manage Note Types, you can choose to clone an existing Note Type (usually Basic) and then rename the new note type. The cloning will enable you to tweak the settings used by this particular deck's records without affecting other decks. NOTE: If you intend to use someone else deck design (its Note Types) as a starting point, you'll need to first temporarily import their deck (from an APKG file). This will make that deck's Note Types available to you. (You can then delete the imported deck if you like.)
 
@@ -80,4 +80,3 @@ For a given flashcard, Anki itself will display the front of the flashcard and p
 To ignore the grid for a given card, press Esc or click the X button. You can then manually press Show Answer as usual. To disable FlashGrids, or to toggle the grid size, use the options in the Tools menu. These settings will last until (a) you toggle them back or, (b) you restart Anki.
 
 [[images/menuItems.png]]
-
