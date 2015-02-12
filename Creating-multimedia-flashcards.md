@@ -32,6 +32,10 @@ TIP: to listen to the audio, click the "Cards..." button and pick any card type 
 
 TIP: If a Note record has media, make it a habit to always tag it indicating whether its media files are copyrighted or in the public domain. (It's best not to mix the two in the same record--e.g. a copyrighted image and public-domain audiorecording. If you do so, try using distinct tags such as pubDomainImg and pubDomainAud, and then don't use pubDomain at all. Ditto for copyrImg, etc.)
 
+## Shrinking media files into manageable sizes
+
+See [[the FlashGrab wiki|https://github.com/sillsdev/flashgrab/wiki]] for info on using Irfanview and Audacity to shrink images and audio files.
+
 ## Sentence Cards
 
 To create a sentence card, click the box next to "Type" and select "Sentence". The steps are the same as for a "Word" card, except that the data fields are different:
