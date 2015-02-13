@@ -34,7 +34,7 @@ TIP: If a Note record has media, make it a habit to always tag it indicating whe
 
 ## Shrinking media files into manageable sizes
 
-See [[the FlashGrab wiki|https://github.com/sillsdev/flashgrab/wiki]] for info on using Irfanview and Audacity to shrink images and audio files.
+See [[the FlashGrab wiki|https://github.com/sillsdev/flashgrab/wiki]] for info on using Irfanview and Audacity to shrink images and audio files. (These can be processed either in batches or one by one.)
 
 ## Sentence Cards
 
