@@ -22,3 +22,6 @@ Download:
 Open source is freely available under the same license as Anki. Created by Jonathan Coombs (SIL International 2015).
 
 For known issues, see the [[Issue Tracker|https://github.com/sillsdev/flashgrid/issues]]
+
+**Contact us**: flashgrid_intl plus... @
+and sil.org
