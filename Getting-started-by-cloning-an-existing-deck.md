@@ -1,3 +1,5 @@
+This functionality is supported through a separate add-on, FlashFork, so you'll need to install that first.
+
 Anki assumes that you will be creating all of your flashcards from scratch. If you want to instead use someone else's deck as a starting point--we'll call this the 'source deck'--then you'll need to clone some or all of these:
 
 * The source deck.
@@ -6,9 +8,9 @@ Anki assumes that you will be creating all of your flashcards from scratch. If y
 
 If you don't need to copy any of their data, then the only thing you need is the Note Type. See [[Getting started]] for details. Otherwise, you'll need to clone the entire deck. This is typically only useful if there is generic data in the Note records, such as images, English meanings, etc.
 
-If there is useful data in the source deck which you wish to repurpose for a different language deck, then you'll need to clone the data. You'll need the FlashGrid add-on installed, as Anki does not provide a way to clone decks, notes or cards. (Technically, you could clone a deck by exporting to plain text and then re-importing into a new deck.)
+If there is useful data in the source deck which you wish to repurpose for a different language deck, then you'll need to clone the data. You'll need the FlashFork add-on installed, as Anki does not provide a way to clone decks, notes or cards. (Technically, you could clone a deck by exporting to plain text and then re-importing into a new deck, but it's a lot of steps.)
 
-FlashGrid provides an "Copy deck..." option in the Tools menu. This feature will generate a brand new ID for each Note record and flashcard so that you can all freely share/sync your decks as you please. You shouldn't just import and directly edit the source deck's records because then Anki would attempt to do a merge or overwrite if these two decks (or any other derivatives) ever ended up on the same computer.
+FlashFork provides a "Copy selected deck..." option in the Tools menu. This feature will generate a brand new ID for each Note record and flashcard so that you can all freely share/sync your decks as you please. You shouldn't just import and directly edit the source deck's records because then Anki would attempt to do a merge or overwrite if these two decks (or any other derivatives) ever ended up on the same computer.
 
 ## Reusing existing data by cloning
 
@@ -18,7 +20,7 @@ Here's the proper way to 'fork' a deck.
 
 1. You import it into Anki by double-clicking the APKG (or via File, Import).
 
-1. Make sure that the latest [FlashGrid](https://ankiweb.net/shared/info/1696860493) is installed. If not, paste 1696860493 into Tools, Addons, Install. Restart Anki. There should now be a new menu option under Tools for copying a deck.
+1. Make sure that the latest [FlashFork](https://ankiweb.net/shared/info/558884301) is installed. If not, paste 558884301 into Tools, Addons, Install. Restart Anki, and there should be a new menu option under Tools for copying a deck.
 
 1. Click to select the newly imported deck, then go to Tools, "Copy deck..." Usually, you should choose to "Clone All" note types.
 
