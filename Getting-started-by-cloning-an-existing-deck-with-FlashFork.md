@@ -22,6 +22,8 @@ Here's the proper way to 'fork' a deck.
 
 1. Make sure that the latest [FlashFork](https://ankiweb.net/shared/info/558884301) is installed. If not, paste 558884301 into Tools, Addons, Install. Restart Anki, and there should be a new menu option under Tools for copying a deck.
 
+  [[images/menuFlashFork.png]]
+
 1. Click to select the newly imported deck, then go to Tools, "Copy deck..." Usually, you should choose to "Clone All" note types.
 
   [[images/cloneOrShare.png]]
