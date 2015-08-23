@@ -1,4 +1,4 @@
-This functionality is supported through a separate add-on, [FlashFork](https://ankiweb.net/shared/info/558884301), so you'll need to install that first.
+This functionality is supported through a separate add-on, [FlashFork](https://github.com/sillsdev/flashfork/wiki), so you'll need to [install that](https://ankiweb.net/shared/info/558884301) first.
 
 Anki assumes that you will be creating all of your flashcards from scratch. If you want to instead use someone else's deck as a starting point--we'll call this the 'source deck'--then you'll need to clone some or all of these:
 
