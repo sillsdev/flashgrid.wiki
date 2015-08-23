@@ -1,4 +1,4 @@
-This functionality is supported through a separate add-on, FlashFork, so you'll need to install that first.
+This functionality is supported through a separate add-on, [FlashFork](https://ankiweb.net/shared/info/558884301), so you'll need to install that first.
 
 Anki assumes that you will be creating all of your flashcards from scratch. If you want to instead use someone else's deck as a starting point--we'll call this the 'source deck'--then you'll need to clone some or all of these:
 
@@ -24,7 +24,7 @@ Here's the proper way to 'fork' a deck.
 
   [[images/menuFlashFork.png]]
 
-1. Click to select the newly imported deck, then go to Tools, "Copy deck..." Usually, you should choose to "Clone All" note types.
+1. Click to select the newly imported deck, then go to Tools, "FlashFork: Copy selected deck..." Usually, you should choose to "Clone All" note types.
 
   [[images/cloneOrShare.png]]
 
