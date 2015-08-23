@@ -1,54 +1,52 @@
 In Anki, you create a Note record containing data and then Anki uses flashcard templates to automatically generate one or more flashcards that display that data. You can customize which fields each Note Type has; in this example we'll use two dictionary-oriented Note Types, LIFT_Word and LIFT_Sentence, which are [included in FlashGrab](https://github.com/sillsdev/flashgrab/blob/master/syncxml/samples/lift-dictionary.apkg). To 'install' it, just download and double-click the APKG file, or select it via File, Import.
 
-Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) and rename them, e.g. to MalayWord and MalaySentence. Below, we'll just use the names "Word" and "Sentence".
+Note: If you might want to customize the fields or flashcards, it's best to [clone these note types](Getting-started-by-cloning-an-existing-deck) before creating Note records with them. And to rename them, e.g. to MalayWord and MalaySentence. Below, we'll just use the names "Word" and "Sentence".
 
-Click Add in the main Anki window, and the Add Notes dialog will appear. For language learning, you'd typically create either a Word card or a Sentence card. 
+In the main Anki window, click either Browse or Deck, then Add, and the Add Notes dialog will appear. For language learning, you'd typically create either a Word card or a Sentence card. 
+
+[[images/addNote.png]]
 
 ## Word cards
 
-To create a set of Word flashcards, click the box next to "Type" and select "Word". ![Note type Selection Box](https://cloud.githubusercontent.com/assets/8202724/6044507/4d772264-ac59-11e4-977c-c33614633a78.PNG) 
+To create a Word flashcard, click the box next to "Type" (circled in brown above) and select "Word". Then fill in the following boxes (which are known as 'fields'):
 
-Then fill in the following boxes (fields):
+* Click in the fields labeled "Lex Audio" or "Audio". You can either (a) record it right then using the red button, or (b) use the paper clip button to select an existing file. (Buttons circled in blue above.)
 
-* Click inside the box next to where it says "Lex Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
+To (a) record it right then, click the record button, as shown above. When you are finished recording, click "Stop". The resulting filename will consist of random characters, and the new file will be stored in your `%userprofile%/Documents/Anki/User 1/collection.media` folder. You can rename it if you do so in both the field and in the actual file's name; but if you find yourself doing this very often, it would be more efficient to use recording software such as Audacity to create the files in `collection.media` with the names you want, and then paste those names in using using the syntax that Anki expects.
 
-To a) record it right then, click the record button icon shown here. ![Word Record Button Circled](https://cloud.githubusercontent.com/assets/8202724/6044506/4d76cf76-ac59-11e4-94ec-492fd90ebf31.PNG). 
+To (b) select a file to use, click on the paper clip button, then use the standard file-choosing dialog to find and select the audio you want to insert. Click "Open". The filename will be entered into the data field using Anki's standard pattern/syntax for audio files, `[sound:filename.mp3]]` , and the file itself will be copied to your `collection.media` folder.
 
-When you are finished recording, click "Stop".
+TIP: to listen to the audio, click the "Cards..." button and pick any card type that includes the field you jut added audio to.
 
-To b) select a file to use, click on the paper clip icon shown here. ![Word Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044508/4d77d61e-ac59-11e4-9383-d2ee239ca441.PNG)
-
-Find the audio you want to insert, select it, and then click "Open". 
+[[images/addAudio.png]]
 
 * If you have a written form, you can type it in the box next to where it says "Lexeme Form" or "Word".
 
 * Type a gloss (brief definition) in the box next to where it says "Glosses" or "Meaning".
 
-* Click inside the box next to where it says "Picture". Then click on the paper clip icon shown here. ![Word Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044508/4d77d61e-ac59-11e4-9383-d2ee239ca441.PNG) 
+* Click in the field labeled "Picture". Then click on the same paper clip icon as described for audio above. Follow the same steps, but choose a picture file rather than an audio file. Rather than showing the filename, Anki will show the picture itself. To view/edit what data is actually being stored in the field, click the dropdown button, then "Edit HTML". The syntax for image files is `<img src="filename.png" />` , which is the standard HTML syntax for displaying an image.
 
-Find the picture you want to insert, select it, and then click "Open". 
+[[images/addPicture.png]]
 
-* Enter any relevant tags in the Tags box, separated by spaces. For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`
+* Enter any relevant tags in the Tags box, separated by spaces. (Circled in brown above.) For example, if you were learning about numbers on day 4, you might tag most of that day's records with `d4 number` or `number d4`.
+
+TIP: If a Note record has media, make it a habit to always tag it indicating whether its media files are copyrighted or in the public domain. (It's best not to mix the two in the same record--e.g. a copyrighted image and public-domain audiorecording. If you do so, try using distinct tags such as pubDomainImg and pubDomainAud, and then don't use pubDomain at all. Ditto for copyrImg, etc.)
+
+## Shrinking media files into manageable sizes
+
+See [[the FlashGrab wiki|https://github.com/sillsdev/flashgrab/wiki]] for info on using Irfanview and Audacity to shrink images and audio files. (These can be processed either in batches or one by one.)
 
 ## Sentence Cards
 
-To create a sentence card, click the box next to "Type" and select "Sentences". ![Sentence Note Type Box Circled](https://cloud.githubusercontent.com/assets/8202724/6044503/4d67f8ca-ac59-11e4-977e-edd778187aa4.PNG)
+To create a sentence card, click the box next to "Type" and select "Sentence". The steps are the same as for a "Word" card, except that the data fields are different:
 
-Then fill in the following boxes (fields):
-
-* Click inside the box next to where it says "Example Audio" or "Audio". You can either a) record it right then or b) select a file to use. 
-
-To a) record it right then, click the record button icon shown here. ![Sentence Record Button Circled](https://cloud.githubusercontent.com/assets/8202724/6044504/4d7589e0-ac59-11e4-9417-1da5b31cf369.PNG) 
-
-When you are finished recording, click "Stop".
-
-To b) select a file to use, click on the paper clip icon shown here. ![Sentence Paper Clip Circled](https://cloud.githubusercontent.com/assets/8202724/6044505/4d76aadc-ac59-11e4-8aa4-2abf5674017f.PNG)
-
-Find the audio you want to insert, select it, and then click "Open". 
+* Click in the field labeled "Example Audio" or "Audio". You can either (a) record it right then using the red record button, or (b) use the paper clip button to select a file to use. (See screenshot above.)
 
 * If you have a written form of the sentence/phrase, type it in the box next to where it says "Example" or "Sentence".
 
 * Type the translation in the box next to where it says "Example Translations" or "Translation".
+
+* If you have a image file for this sentence, click inside "Picture", then use the paper clip button to select a file to use. (See screenshot above.)
 
 * Enter any relevant tags in the Tags box, separated by spaces. (See above.)
 

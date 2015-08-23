@@ -1,6 +1,6 @@
 The way you interact with FlashGrid is that it pops up a dialog like this one every time Anki shows you a flashcard during a practice session. In this case the front of the card is just some audio that is automatic played, and the back has an image and written meaning. FlashGrid randomly selects three other card backs of the same flashcard type, so that you have to decide which one to click.
 
-![indopublicdomainimages](https://cloud.githubusercontent.com/assets/2960858/6032480/317e6278-abcf-11e4-8e38-e30f6a0bedc7.png)
+[[images/indoPublicDomainImages.png]]
 
 Once you've clicked on the correct card back, the dialog disappears and Show Answer is pressed automatically.
 
