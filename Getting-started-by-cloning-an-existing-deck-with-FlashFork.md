@@ -12,7 +12,7 @@ If there is useful data in the source deck which you wish to repurpose for a dif
 
 FlashFork provides a "Copy selected deck..." option in the Tools menu. This feature will generate a brand new ID for each Note record and flashcard so that you can all freely share/sync your decks as you please. You shouldn't just import and directly edit the source deck's records because then Anki would attempt to do a merge or overwrite if these two decks (or any other derivatives) ever ended up on the same computer.
 
-TIP: You may also wish to first merge any [subdecks](http://ankisrs.net/docs/manual.html#decks) into the main deck. Although subdecks are just stored as specially-named separate decks, and so their structure would probably be preserved by copying them separately (unverified), there's a big caveat: if you are generating new note types while copying (recommended, usually), then each subdeck will end up with its own separate note types (not good, hard to maintain).
+TIP: You may also wish to first merge any [subdecks](http://ankisrs.net/docs/manual.html#decks) into the main deck. To do this, select the cards that are in subdecks (you may wish to apply distinguishing tags at this point) use the Change Deck button to move them, and then delete the now-empty subdecks. Although subdecks are just stored as specially-named separate decks, and so their structure would probably be preserved by copying them separately (unverified), there's a big caveat: if you are generating new note types while copying (recommended, usually), then each subdeck will end up with its own separate note types (not good, hard to maintain).
 
 ## Reusing existing data by cloning
 
