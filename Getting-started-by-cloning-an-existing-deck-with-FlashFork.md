@@ -1,4 +1,6 @@
-This functionality is supported through a separate add-on, [FlashFork](https://github.com/sillsdev/flashfork/wiki), so you'll need to [install that](https://ankiweb.net/shared/info/558884301) first.
+This functionality is supported through a separate add-on, [FlashFork](https://github.com/sillsdev/flashfork/wiki), so you'll need to [install that](https://ankiweb.net/shared/info/558884301) first. 
+
+TIP: You may also wish to first merge any subdecks into the main deck, to reduce the amount of copying involved. Although subdecks are just stored as specially-named separate decks, and so their structure would probably be preserved by copying them separately (not tested), there are caveats. If you are generating new note types while copying (recommended, usually), then each subdeck will end up with separate note types (not good, hard to maintain). 
 
 Anki assumes that you will be creating all of your flashcards from scratch. If you want to instead use someone else's deck as a starting point--we'll call this the 'source deck'--then you'll need to clone some or all of these:
 
