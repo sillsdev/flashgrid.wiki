@@ -1,7 +1,5 @@
 This functionality is supported through a separate add-on, [FlashFork](https://github.com/sillsdev/flashfork/wiki), so you'll need to [install that](https://ankiweb.net/shared/info/558884301) first. 
 
-TIP: You may also wish to first merge any subdecks into the main deck, to reduce the amount of copying involved. Although subdecks are just stored as specially-named separate decks, and so their structure would probably be preserved by copying them separately (not tested), there are caveats. If you are generating new note types while copying (recommended, usually), then each subdeck will end up with separate note types (not good, hard to maintain). 
-
 Anki assumes that you will be creating all of your flashcards from scratch. If you want to instead use someone else's deck as a starting point--we'll call this the 'source deck'--then you'll need to clone some or all of these:
 
 * The source deck.
@@ -13,6 +11,8 @@ If you don't need to copy any of their data, then the only thing you need is the
 If there is useful data in the source deck which you wish to repurpose for a different language deck, then you'll need to clone the data. You'll need the FlashFork add-on installed, as Anki does not provide a way to clone decks, notes or cards. (Technically, you could clone a deck by exporting to plain text and then re-importing into a new deck, but it's a lot of steps.)
 
 FlashFork provides a "Copy selected deck..." option in the Tools menu. This feature will generate a brand new ID for each Note record and flashcard so that you can all freely share/sync your decks as you please. You shouldn't just import and directly edit the source deck's records because then Anki would attempt to do a merge or overwrite if these two decks (or any other derivatives) ever ended up on the same computer.
+
+TIP: You may also wish to first merge any subdecks into the main deck. Although subdecks are just stored as specially-named separate decks, and so their structure would probably be preserved by copying them separately (not tested), there's a big caveat: if you are generating new note types while copying (recommended, usually), then each subdeck will end up with its own separate note types (not good, hard to maintain).
 
 ## Reusing existing data by cloning
 
