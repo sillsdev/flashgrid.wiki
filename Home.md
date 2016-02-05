@@ -11,12 +11,12 @@ TIP: If you've not used Anki before, please [[get comfortable with it first|Anki
 
 [[images/indoPublicDomainImages.png]]
 
-### Download:
+### Download/Install:
 
 * Anki: http://ankisrs.net/#download
 (Choose a desktop version for Windows, Mac, or Linux. So far, FlashGrid has only been tested on Windows.)
 
-* FlashGrid addon: 260884383 (<https://ankiweb.net/shared/info/260884383>). This location's first version was v0.17. If you had previously downloaded it from the original location, 1696860493 (<https://ankiweb.net/shared/info/1696860493>), the last version there was also v0.17. For future upgrades, use the new number; if that does not work, uninstall (see below) and then install with the new number. (After installing any add-on, restart Anki.)
+* FlashGrid addon: In Anki, under Tools > Add-ns, paste in the number 260884383 (<https://ankiweb.net/shared/info/260884383>). This location's first version was v0.17. If you had previously downloaded it from the original location, 1696860493 (<https://ankiweb.net/shared/info/1696860493>), the last version there was also v0.17. For future upgrades, use the new number; if that does not work, uninstall (see below) and then install with the new number. (After installing any add-on, restart Anki.)
 
 * Shared decks: <https://ankiweb.net/shared/decks/images>
 
