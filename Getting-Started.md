@@ -72,11 +72,11 @@ This is a way of jump-starting your own deck by cloning the other deck's Note Ty
 
 ### (d) Getting started by pulling external data into Anki
 
-You can use [FlashGrab](https://ankiweb.net/shared/info/915685712) to pull your data from an XML file (such as a LIFT file). This allows you to do all of your data editing outside of Anki (e.g. in WeSay or FLEx) and periodically one-way-sync the data. It's best to set this up after you are comfortable with how Anki works and how a deck's data is set up.
+You can use [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]] to pull your data from an XML file (such as a LIFT file). This allows you to do all of your data editing outside of Anki (e.g. in WeSay or FLEx) and periodically one-way-sync the data. It's best to set this up after you are comfortable with how Anki works and how a deck's data is set up.
 
 WARNING: For a given deck, you can *either* do *all* your editing in Anki or *none* of it there. FlashGrab will silently overwrite any edits you do make to that deck in Anki.
 
-If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead. But if you do intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using [[FlashGrab|https://github.com/sillsdev/flashgrab/wiki]].
+If this will be a one-time import, try using [[Anki's data importer|http://ankisrs.net/docs/manual.html#importing]] instead. But if you do intend to keep editing the source data, and the data is in an XML file (such as a LIFT file, for lexicons from WeSay or FLEx), consider setting up a one-way sync using FlashGrab.
 
 ### An Example of what not to do:
 
